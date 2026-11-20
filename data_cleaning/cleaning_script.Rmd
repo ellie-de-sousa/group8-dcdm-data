@@ -1,0 +1,857 @@
+---
+title: "cleaning_script"
+output: html_document
+date: "2026-11-17"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r}
+library(tidyverse)
+```
+
+
+Make a list called 'files' of all the csv files
+```{r}
+files <- list.files("group8_data", pattern = "\\.csv$", full.names = TRUE)
+```
+
+
+
+- Search through list for everything in column 1 (V1) of each file
+- These entries will become column names in final database so need to make sure     they match
+```{r}
+fields <- c()
+
+for(i in 1:length(files)) {
+  fields <- c(fields, read.csv(files[i], header = FALSE)$V1)
+}
+
+table(fields)
+```
+- Previous command gave warning 'Warning in scan(file = file, what = what, sep = sep, quote = quote, dec = dec,  : EOF within quoted string'
+  
+- Used code from https://search.r-project.org/R/refmans/base/html/conditions.html
+- Searches through files and finds the file which gives the error
+
+```{r}
+warning_files <- character()
+
+for (i in seq_along(files)) {
+  withCallingHandlers(
+    read.csv(files[i], header = FALSE),
+    warning = function(w) {
+      if (grepl("EOF within quoted string", conditionMessage(w))) {
+        warning_files <<- c(warning_files, files[i])}})}
+
+warning_files
+
+```
+
+- Only 1 file produces error
+    - One line contain parameter name and mouse life stage with spelling error
+- Code substitutes line with the properly formatted lines 
+- Save new file with same file name followed by _fixed.csv
+```{r}
+warning_file <- readLines(warning_files[1])
+
+fixed_lines <- sub(
+  '"parameter_name","Periphery average speed"_life_stage","Early adult"',
+  '"parameter_name","Periphery average speed"\n"mouse_life_stage","Early adult"',
+  warning_file,
+  fixed = TRUE
+)
+
+fixed_file <- sub("\\.csv$", "_fixed.csv", warning_files[1])
+
+writeLines(fixed_lines, fixed_file)
+
+test <- read.csv(fixed_file, header = FALSE)
+
+```
+
+
+- make new list of files and remove the old an2493188588.csv but keep fixed file
+```{r}
+files_clean <- list.files("group8_data", pattern = "\\.csv$", full.names = TRUE)
+
+files_clean <- files_clean[
+  basename(files_clean) != "an2493188588.csv"]
+
+```
+
+
+- check new list
+```{r}
+fields_clean <- c()
+
+for(i in 1:length(files_clean)) {
+  fields_clean <- c(fields_clean, read.csv(files_clean[i], header = FALSE)$V1)
+}
+
+table(fields_clean)
+```
+
+combine files into df
+```{r}
+df <- read_csv(files_clean,
+               col_names = FALSE,
+               col_types = "cc",
+               id = "file")
+```
+
+- Produces warning 
+    - Can see 'allele_symbol"Cabp5<tm1b(-KOMP)Wtsi>' in fields which is clearl an           error in csv structure so find file to fix 
+```{r}
+files_clean[sapply(files_clean, function(f) {
+  data <- read_csv(f, col_names = FALSE, col_types = "cc")
+  any(grepl("Cabp5", data$X1))})]
+```
+
+- Correct file so 'allele_symbol"Cabp5<tm1b(-KOMP)Wtsi>' is split into 2 columns and    now every csv has 2 complete columns 
+```{r}
+edit <- readLines("group8_data/an5748428158.csv")
+
+edited_file <- sub(
+  '"allele_symbol""Cabp5<tm1b(-KOMP)Wtsi>"',
+  '"allele_symbol","Cabp5<tm1b(-KOMP)Wtsi>"',
+  edit,
+  fixed = TRUE)
+
+fixed_file2 <- sub(
+  "\\.csv$", "_fixed.csv",
+  "group8_data/an5748428158.csv")
+
+writeLines(edited_file, fixed_file2)
+
+test <- read.csv(fixed_file2, header = FALSE)
+
+```
+
+
+-Make new files list again
+```{r}
+files_clean <- list.files("group8_data", pattern = "\\.csv$", full.names = TRUE)
+
+files_clean <- files_clean[
+  !basename(files_clean) %in% c("an5748428158.csv","an2493188588.csv")]
+```
+
+
+- Combine files into df
+  - initially 2 columns matching structure of the csv 
+  - then pivot table so values in column 1 of each file become the column headings in     the large data frame
+```{r}
+df <- read_csv(files_clean,
+               col_names = FALSE,
+               col_types = "cc",
+               id = "file")
+
+df <- df %>% 
+  pivot_wider(names_from = X1, values_from = X2)
+```
+
+
+- Differences in spelling forms separate columns so need to correct the headings to combine the columns
+```{r}
+names(df)
+
+#lacz_skeletal_muscle
+df$lacz_skeletal_muscle <- coalesce(df$lacz_skeletal_muscle, df$lace_skeletal_muscle)
+
+df$lace_skeletal_muscle <- NULL
+
+
+
+#parameter_stable_id
+df$parameter_stable_id <- coalesce(df$parameter_stable_id, df$`p@rameter_stable_id`)
+
+df$`p@rameter_stable_id` <- NULL
+
+
+
+#lacz_heart
+df$lacz_heart <- coalesce(df$lacz_heart, df$laczHart)
+df$laczHart <- NULL
+
+
+#lacz_liver
+df$lacz_liver <- coalesce(df$lacz_liver, df$laczLiver)
+df$laczLiver <- NULL
+```
+
+
+- Now all column titles match so can start cleaning
+- Drop path in the file column so just have file names rather than complete path
+
+```{r}
+df$file <- basename(df$file)
+```
+
+
+gene_accession_id
+
+- 9-11 characters long
+- alphanumeric
+
+```{r}
+sum(is.na(df$gene_accession_id))
+
+df %>% 
+  filter(nchar(gene_accession_id) <9 | nchar(gene_accession_id) > 11)
+
+df %>%
+  filter(!grepl("^MGI:[A-Za-z0-9]+$", gene_accession_id))
+```
+
+lacz_blood
+
+- 7-19
+- No data, ambiguous, expression, imageOnly, no expression, tissue not available
+
+```{r}
+sum(is.na(df$lacz_blood))
+
+df %>%
+  distinct(lacz_blood)
+
+#remove extra characters
+df$lacz_blood <- gsub("[^A-Za-z ]", "", df$lacz_blood)
+
+#fix capitalisation to match SOP
+df <- df %>%
+  mutate(lacz_blood = str_to_lower(lacz_blood))
+
+df$lacz_blood[df$lacz_blood == "no data"] <- "No data"
+```
+
+
+lacz_brain
+
+- 7-19
+- No data, ambiguous, expression, imageOnly, no expression, tissue not available
+
+```{r}
+sum(is.na(df$lacz_brain))
+
+df %>%
+  distinct(lacz_brain)
+
+df$lacz_brain <- gsub("[^A-Za-z ]", "", df$lacz_brain)
+
+df <- df %>%
+  mutate(lacz_brain = str_to_lower(lacz_brain))
+
+
+df$lacz_brain[df$lacz_brain == "imageonly"] <- "imageOnly"
+```
+
+
+
+
+
+lacz_colon
+
+- 7-19
+- No data, ambiguous, expression, imageOnly, no expression, tissue not available
+
+```{r}
+sum(is.na(df$lacz_colon))
+
+df %>%
+  distinct(lacz_colon)
+
+df$lacz_colon <- gsub("[^A-Za-z ]", "", df$lacz_colon)
+
+df <- df %>%
+  mutate(lacz_colon = str_to_lower(lacz_colon))
+
+df$lacz_colon[df$lacz_colon == "no data"] <- "No data"
+
+```
+
+
+lacz_eye
+
+- 7-19
+- No data, ambiguous, expression, imageOnly, no expression, tissue not available
+
+```{r}
+sum(is.na(df$lacz_eye))
+
+df %>%
+  distinct(lacz_eye)
+
+df$lacz_eye <- gsub("[^A-Za-z ]", "", df$lacz_eye)
+
+df <- df %>%
+  mutate(lacz_eye = str_to_lower(lacz_eye))
+```
+
+
+lacz_heart
+
+- 7-19
+- No data, ambiguous, expression, imageOnly, no expression, tissue not available
+```{r}
+sum(is.na(df$lacz_heart))
+
+df %>%
+  distinct(lacz_heart)
+
+df$lacz_heart <- gsub("[^A-Za-z ]", "", df$lacz_heart)
+
+df <- df %>%
+  mutate(lacz_heart = str_to_lower(lacz_heart))
+
+df$lacz_heart[df$lacz_heart == "imageonly"] <- "imageOnly"
+```
+
+
+lacz_kidney
+
+- 7-19
+- No data, ambiguous, expression, imageOnly, no expression, tissue not available
+```{r}
+sum(is.na(df$lacz_kidney))
+
+df %>%
+  distinct(lacz_kidney)
+
+df$lacz_kidney <- gsub("[^A-Za-z ]", "", df$lacz_kidney)
+
+df <- df %>%
+  mutate(lacz_kidney = str_to_lower(lacz_kidney))
+
+df$lacz_kidney[df$lacz_kidney == "imageonly"] <- "imageOnly"
+```
+
+
+lacz_liver
+
+- 7-19
+- No data, ambiguous, expression, imageOnly, no expression, tissue not available
+```{r}
+sum(is.na(df$lacz_liver))
+
+df %>%
+  distinct(lacz_liver)
+
+df$lacz_liver <- gsub("[^A-Za-z ]", "", df$lacz_liver)
+
+df <- df %>%
+  mutate(lacz_liver = str_to_lower(lacz_liver))
+
+df$lacz_liver[df$lacz_liver == "imageonly"] <- "imageOnly"
+```
+
+
+lacz_lung
+
+- 7-19
+- No data, ambiguous, expression, imageOnly, no expression, tissue not available
+```{r}
+sum(is.na(df$lacz_lung))
+
+df %>%
+  distinct(lacz_lung)
+
+df$lacz_lung <- gsub("[^A-Za-z ]", "", df$lacz_lung)
+
+df <- df %>%
+  mutate(lacz_lung = str_to_lower(lacz_lung))
+
+df$lacz_lung[df$lacz_lung == "imageonly"] <- "imageOnly"
+```
+
+
+lacz_skeletal_muscle
+
+- 7-19
+- No data, ambiguous, expression, imageOnly, no expression, tissue not available
+```{r}
+sum(is.na(df$lacz_skeletal_muscle))
+
+df %>%
+  distinct(lacz_skeletal_muscle)
+
+df$lacz_skeletal_muscle <- gsub("[^A-Za-z ]", "", df$lacz_skeletal_muscle)
+
+df <- df %>%
+  mutate(lacz_skeletal_muscle = str_to_lower(lacz_skeletal_muscle))
+
+df$lacz_skeletal_muscle[df$lacz_skeletal_muscle == "imageonly"] <- "imageOnly"
+
+df$lacz_skeletal_muscle[df$lacz_skeletal_muscle == "no data"] <- "No data"
+```
+
+
+lacz_skin
+
+- 7-19
+- No data, ambiguous, expression, imageOnly, no expression, tissue not available
+```{r}
+sum(is.na(df$lacz_skin))
+
+df %>%
+  distinct(lacz_skin)
+
+df$lacz_skin <- gsub("[^A-Za-z ]", "", df$lacz_skin)
+
+df <- df %>%
+  mutate(lacz_skin = str_to_lower(lacz_skin))
+
+df$lacz_skin[df$lacz_skin == "imageonly"] <- "imageOnly"
+
+df$lacz_skin[df$lacz_skin == "noexpression"] <- "no expression"
+```
+
+
+lacz_vascular_system
+
+- 7-19
+- No data, ambiguous, expression, imageOnly, no expression, tissue not available
+```{r}
+sum(is.na(df$lacz_vascular_system))
+
+df %>%
+  distinct(lacz_vascular_system)
+
+df$lacz_vascular_system <- gsub("[^A-Za-z ]", "", df$lacz_vascular_system)
+
+df <- df %>%
+  mutate(lacz_vascular_system = str_to_lower(lacz_vascular_system))
+
+df$lacz_vascular_system[df$lacz_vascular_system == "no data"] <- "No data"
+```
+
+
+p_value
+- float
+- value 0-1
+
+```{r}
+class(df$p_value)
+
+sum(is.na(df$p_value))
+
+df %>%
+  filter(is.na(as.numeric(p_value)) & !is.na(p_value))
+
+df$p_value[df$p_value == "o"] <- "0"
+
+
+df <- df %>%
+  mutate(p_value = as.numeric(p_value))
+
+
+df %>%
+  filter(p_value <0 | p_value > 1) %>%
+  arrange(p_value)
+
+
+#make pvalue outside range = NA
+
+df <- df %>%
+  mutate(p_value = ifelse(p_value < 0 | p_value > 1, NA, p_value))
+
+```
+
+
+
+strain_name
+
+- B6Brd;B6Dnk;B6N-Tyr<c-Brd>, C57BL/6Brd-Tyr<c-Brd>, C57BL/6Dnk, C57BL/6JTyr;C57BL/6N, C57BL/6N, C57BL/6NCrl, C57BL/6NJ, C57BL/6NTac, C57BL/6NTacDen
+```{r}
+
+sum(is.na(df$strain_name))
+
+df %>%
+  distinct(strain_name)
+
+strains <- c(
+  "B6Brd;B6Dnk;B6N-Tyr<c-Brd>",
+  "C57BL/6Brd-Tyr<c-Brd>",
+  "C57BL/6Dnk",
+  "C57BL/6JTyr;C57BL/6N",
+  "C57BL/6N",
+  "C57BL/6NCrl",
+  "C57BL/6NJ",
+  "C57BL/6NTac",
+  "C57BL/6NTacDen")
+
+
+df %>%
+  filter(!strain_name %in% strains) %>%
+  distinct(strain_name)
+
+# One strain name is incomplet:
+df %>%
+  filter(strain_name == "C57BL/6JTyr;C")
+
+df$strain_name[df$strain_name == "C57BL/6JTyr;C"] <- "C57BL/6JTyr;C57BL/6N"
+
+```
+
+
+parameter_name
+
+- 2-200
+
+```{r}
+sum(is.na(df$parameter_name))
+
+df %>% 
+  filter(nchar(parameter_name) <2  | nchar(parameter_name) > 200)
+
+n_distinct(df$parameter_name)
+
+df %>%
+  count(parameter_name) %>%
+  arrange(parameter_name)
+
+# some differences due to capitalisation so create list of these entries 
+
+df %>%
+  group_by(parameter_lower = tolower(parameter_name)) %>%
+  filter(n_distinct(parameter_name) > 1) %>%
+  distinct(parameter_name) %>%
+  arrange(parameter_name) %>%
+  select(parameter_name)
+
+# create list of these entries 
+names_to_change <- df %>%
+  group_by(parameter_lower = tolower(parameter_name)) %>%
+  filter(n_distinct(parameter_name) > 1) %>%
+  pull(parameter_name) %>%
+  unique()
+
+#change only these entries so standardise the entries  
+df$parameter_name[df$parameter_name %in% names_to_change] <-
+  str_to_sentence(df$parameter_name[df$parameter_name %in% names_to_change])
+```
+
+
+parameter_stable_id
+
+- 15-20 characters long
+```{r}
+sum(is.na(df$parameter_stable_id))
+
+df %>%
+  filter(grepl("[^A-Za-z0-9_]", parameter_stable_id))
+
+#remove any incorrect symbols
+df$parameter_stable_id <- gsub("[^A-Za-z0-9_ -]", "", df$parameter_stable_id)
+
+#remove any '-' not in 'M-G-P'
+df$parameter_stable_id <- ifelse(
+  startsWith(df$parameter_stable_id, "M-G-P"),
+  paste0("M-G-P", gsub("-", "", substring(df$parameter_stable_id, 6))),
+  gsub("-", "", df$parameter_stable_id))
+
+#remove any multiples of '_'
+df$parameter_stable_id <- sub("^_+", "", df$parameter_stable_id)
+
+#capitalise letters
+df <- df %>%
+  mutate(parameter_stable_id = str_to_upper(parameter_stable_id))
+```
+
+parameter_stable_id (continued)
+```{r}
+#create list of what comes before '<' in id
+start <- c("CCP", "ESLIM", "HMGU", "HMGULA", "HRWL", "HRWLIP", "HRWLLA",
+            "IMPC", "ICS", "ICSLA", "JAX", "JAXLA", "M-G-P", "MGP", "TCP", "UCD")
+
+#organise by length to longer ids matched first otheriwse 'ICS' will leave 'LA' from 'ICSLA'
+start <- start[order(-nchar(start))]
+
+#create string of entries separated by '|'
+start_string <- paste0("^(", paste(start, collapse = "|"), ")")
+
+#create list of the full ids
+id   <- df$parameter_stable_id
+
+#create list of ids without the starts
+rest <- sub(start_string, "", id)
+
+
+#identify ids that do not start with the specified starts
+df %>%
+  filter(!grepl(start_string, parameter_stable_id)) %>%
+  count(parameter_stable_id, sort = TRUE)
+
+# Visually compare parameter names to see correct ID
+
+#various '_' in IMPC so remove any format of this
+df <- df %>%
+  mutate(parameter_stable_id = sub("^I_?M_?P_?C", "IMPC", parameter_stable_id))
+
+
+#search in dataframe for matching parameter name for entries that don't match to determine correct format
+df$parameter_stable_id[df$parameter_stable_id == "ESL_IM_020_001_002"] <- "ESLIM_020_001_002"
+
+df$parameter_stable_id[df$parameter_stable_id == "H_MGU_ROT_002_001"] <- "HMGU_ROT_002_001"
+
+df$parameter_stable_id[df$parameter_stable_id == "MG_P_007_001_007"] <- "M-G-P_007_001_007"
+
+df$parameter_stable_id[df$parameter_stable_id == "MG_P_MLN_005_001"] <- "MGP_MLN_005_001"
+
+df$parameter_stable_id[df$parameter_stable_id == "M_GP_006_001_022"] <- "M-G-P_006_001_022"
+
+df$parameter_stable_id[df$parameter_stable_id == "M_GP_014_001_013"] <- "M-G-P_014_001_013"
+
+df$parameter_stable_id[df$parameter_stable_id == "M_GP_CSD_005_001"] <- "MGP_CSD_005_001"
+
+df$parameter_stable_id[df$parameter_stable_id == "M_GP_CSD_095_001"] <- "MGP_CSD_095_001"
+
+df$parameter_stable_id[df$parameter_stable_id == "T_CP_CHL_063_001"] <- "TCP_CHL_063_001"
+
+
+#search for patterns in the following characters, print a '9' for any letter and an 'A' for any letter'
+#count how many time each pattern appears
+
+df %>%
+  filter(!is.na(parameter_stable_id)) %>%
+  mutate(rest  = sub(start_string, "", parameter_stable_id),
+         shape = gsub("[0-9]", "9", gsub("[A-Z]", "A", rest))) %>%
+  count(shape, sort = TRUE)
+
+#remove any extra '_'
+df <- df %>%
+  mutate(parameter_stable_id = gsub("_+", "_", parameter_stable_id))
+
+#sets valid patterns as 3letters_3numbers_3numbers or 3numbers_3numbers_3numbers
+valid_pattern <- paste0(start_string, "(_[A-Z]{3}_[0-9]{3}_[0-9]{3}|_[0-9]{3}_[0-9]{3}_[0-9]{3})$")
+
+#search for entries that don't match this patter
+df %>%
+  filter(
+    !is.na(parameter_stable_id),
+    !grepl(valid_pattern, parameter_stable_id)
+  ) %>%
+  count(parameter_stable_id, sort = TRUE)
+
+#removes '_' and inserts to match set patterns
+df <- df %>%
+  mutate(
+    parameter_stable_id = gsub("_", "", parameter_stable_id),
+    parameter_stable_id = sub(paste0(start_string, "([A-Z]{3})([0-9]{3})([0-9]{3})$"),
+                              "\\1_\\2_\\3_\\4", parameter_stable_id),
+    parameter_stable_id = sub(paste0(start_string, "([0-9]{3})([0-9]{3})([0-9]{3})$"),
+                              "\\1_\\2_\\3_\\4", parameter_stable_id))
+  
+
+```
+
+
+mouse_life_stage
+- 4-17 characters
+- Values are E12.5; E15.5; E18.5; E9.5; Early adult; Late adult; Middle aged adult
+
+```{r}
+sum(is.na(df$mouse_life_stage))
+
+df %>%
+  distinct(mouse_life_stage)
+
+df$mouse_life_stage <- gsub("[^A-Za-z0-9 ]", "", df$mouse_life_stage)
+
+df <- df %>%
+  mutate(mouse_life_stage = str_to_sentence(mouse_life_stage))
+
+df$mouse_life_stage[df$mouse_life_stage == "E185"] <- "E18.5"
+
+df$mouse_life_stage[df$mouse_life_stage == "E125"] <- "E12.5"
+
+df$mouse_life_stage[df$mouse_life_stage == "E155"] <- "E15.5"
+
+df$mouse_life_stage[df$mouse_life_stage == "E95"] <- "E9.5"
+
+```
+
+
+allel_symbol
+
+- 10-35 characters
+- needs () and <>
+
+```{r}
+sum(is.na(df$allele_symbol))
+
+df %>% 
+  filter(nchar(allele_symbol) <10 | nchar(allele_symbol) > 35)
+
+#check every entry has 1 '<' and 1 '>'
+df %>%
+  filter(!is.na(allele_symbol)) %>%
+  filter(str_count(allele_symbol, fixed("<")) != 1 | str_count(allele_symbol, fixed(">")) != 1)
+
+#one file was incomplete <> so edited:
+df$allele_symbol[df$analysis_id == "an1735363928"] <- "Dbn1<tm1b(KOMP)Wtsi>"
+
+#Remove other symbols from names
+df %>%
+  filter(!is.na(allele_symbol)) %>%
+  filter(grepl("[^A-Za-z0-9()<>]", allele_symbol))
+
+df$allele_symbol <- gsub("[^A-Za-z0-9()<>]", "", df$allele_symbol)
+
+#make first letter capital
+df$allele_symbol <- str_replace(df$allele_symbol, "^.", toupper)
+
+df %>%
+  distinct(allele_symbol)
+
+#standardise capitalisation of 'KOMP', 'EUCOMM' and 'NCOM'
+df$allele_symbol <- str_replace_all(df$allele_symbol, regex("komp", ignore_case = TRUE), "KOMP")
+df$allele_symbol <- str_replace_all(df$allele_symbol, regex("eucomm", ignore_case = TRUE), "EUCOMM")
+df$allele_symbol <- str_replace_all(df$allele_symbol, regex("ncom", ignore_case = TRUE), "NCOM")
+
+#checks missing brackets or incorrect placing
+df %>%
+  filter(!is.na(allele_symbol)) %>%
+  filter(str_count(allele_symbol, fixed("(")) !=str_count(allele_symbol, fixed(")")) |!grepl("\\([^()]+\\)", allele_symbol))
+
+# Remove extra brackets - remove all and then insert back into place
+df$allele_symbol <- gsub("[()]", "", df$allele_symbol)
+
+df$allele_symbol <- gsub("KOMP", "(KOMP)", df$allele_symbol)
+df$allele_symbol <- gsub("EUCOMM", "(EUCOMM)", df$allele_symbol)
+df$allele_symbol <- gsub("NCOM", "(NCOM)", df$allele_symbol)
+df$allele_symbol <- gsub("IST12471H5", "(IST12471H5)", df$allele_symbol)
+
+
+# remaining symbols have no () but manual search shows there are no variations of them with ()
+
+#identify allele symbols that differ due to capitalisation 
+df %>%
+  group_by(allele_lower = tolower(allele_symbol)) %>%
+  filter(n_distinct(allele_symbol) > 1) %>%
+  distinct(allele_symbol) %>%
+  arrange(allele_lower)
+
+#standardise capitalisation between ')' and '>'
+df$allele_symbol <- str_replace(
+  df$allele_symbol,
+  "(?<=\\)).*?(?=>)",
+  str_to_title)
+
+#standardise capitalisation between '<' and '('
+df$allele_symbol <- str_replace(
+  df$allele_symbol,
+  "(?<=<).*?(?=\\()",
+  str_to_title)
+
+```
+
+
+gene_symbol
+
+- string
+- 1-13 characters
+- title format
+- alphanumeric 
+```{r}
+#remove character symbols
+df$gene_symbol <- gsub("[^A-Za-z0-9]", "", df$gene_symbol)
+
+#title format to match SOP
+df <- df %>%
+  mutate(gene_symbol = str_to_title(gene_symbol))
+
+df %>%
+  count(gene_symbol, sort = TRUE)
+
+df %>%
+  filter(is.na(gene_symbol))
+```
+
+
+```{r}
+df %>%
+  filter(is.na(gene_symbol))
+
+#for missing gene symbols, take allele symbol and remove everything after the '<' to obtain the gene symbol
+df$gene_symbol[is.na(df$gene_symbol)] <- sub("<.*", "", df$allele_symbol[is.na(df$gene_symbol)])
+
+#change to title format to match SOP
+df <- df %>%
+  mutate(gene_symbol = str_to_title(gene_symbol))
+
+#identify where gene symbol and allele symbol do not match
+df %>%
+  filter(
+    !is.na(gene_symbol),
+    !is.na(allele_symbol)
+  ) %>%
+  filter(gene_symbol != sub("<.*", "", allele_symbol))
+
+#standardise capitalisation of gene name in allele symbol
+df$allele_symbol <- str_replace(
+  df$allele_symbol,
+  "^[^<]+",
+  function(x) str_to_title(x))
+```
+
+
+
+
+analysis_id
+
+- string
+- 12 characters long
+- alphanumerical
+- unique
+```{r}
+sum(is.na(df$analysis_id))
+
+#check if 12 characters long
+df %>% 
+  filter(nchar(analysis_id) !=12)
+
+#one row has extra 'xxxxx' on end which we remove
+df$analysis_id[df$analysis_id == "an1289472054xxxxxxxxxxxxxx"] <- "an1289472054"
+
+
+df %>%
+  filter(!grepl("^[A-Za-z0-9]+$", analysis_id))
+
+#compare entries in df to unique ids
+nrow(df)#27370
+
+n_distinct(df$analysis_id)#27313
+
+df %>%
+  count(analysis_id) %>%
+  filter(n > 1) #57 analysis ids appear twice
+
+
+#check if whole row is the same:
+df %>%
+  group_by(analysis_id) %>%
+  filter(n() > 1) %>%
+  arrange(analysis_id)
+
+#ignoring file column, identify rows which have the same id but differneces in other columns
+df %>%
+  group_by(analysis_id) %>%
+  filter(n() > 1) %>%
+  filter(n_distinct(across(-file)) > 1) %>%
+  arrange(analysis_id)
+
+#keep row with fewest missing values
+df <- df %>%
+  group_by(analysis_id) %>%
+  slice_min(rowSums(is.na(pick(everything()))), with_ties = FALSE) %>%
+  ungroup()
+
+```
+
+```{r}
+write.csv(df, "cleaned_data.csv", row.names = FALSE)
+```
+
