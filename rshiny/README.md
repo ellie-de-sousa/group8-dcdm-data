@@ -1,6 +1,6 @@
-# IMPC Phenotype Explorer (Group 8 RShiny dashboard)
+# IMPC Phenotype Explorer 
 
-Hi, this is the interactive dashboard for the cleaned IMPC phenotype scores.
+Hiii, this is the interactive dashboard for the cleaned IMPC phenotype scores.
 
 1.  **Gene tab:** all phenotype scores for a chosen knockout gene.
 2.  **Phenotype tab:** scores for a chosen phenotype across all knockout genes.
