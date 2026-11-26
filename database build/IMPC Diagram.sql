@@ -1,6 +1,6 @@
 CREATE TABLE IF NOT EXISTS `Parameter` (
 	`parameterId` VARCHAR(50) NOT NULL,
-	`name_parameter` VARCHAR(255),
+	`parameter_name` VARCHAR(255),
 	`parameter_description` TEXT(65535),
 	`procedure_id` VARCHAR(20),
 	`isMandatory` BOOLEAN,
