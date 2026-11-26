@@ -1,0 +1,83 @@
+---
+title: "final_qc_script.Rmd"
+output: html_document
+date: "2026-11-23"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r}
+library(dplyr)
+
+data <- read.csv("cleaned_data.csv", stringsAsFactors = FALSE)
+```
+
+```{r}
+allowed_strain <- c("B6Brd;B6Dnk;B6N-Tyr<c-Brd>", "C57BL/6Brd-Tyr<c-Brd>", "C57BL/6Dnk", "C57BL/6JTyr;C57BL/6N", "C57BL/6N", "C57BL/6NCrl", "C57BL/6NJ", "C57BL/6NTac", "C57BL/6NTacDen")
+
+allowed_life_stage <- c("E12.5", "E15.5", "E18.5", "E9.5", "Early adult", "Late adult", "Middle aged adult")
+
+allowed_lacz <- c("No data", "ambiguous", "expression", "imageOnly", "no expression",
+  "tissue not available")
+```
+
+```{r}
+QC <- data %>%
+  mutate(
+    QC_analysis_id =
+      is.na(analysis_id) |
+      nchar(analysis_id) == 12 &
+      grepl("^[A-Za-z0-9]+$", analysis_id),
+    
+    QC_gene_accession_id =
+      is.na(gene_accession_id) |
+      nchar(gene_accession_id) >= 9 & nchar(gene_accession_id) <= 11 &
+      grepl("^[A-Za-z0-9:]+$", gene_accession_id),
+
+    QC_gene_symbol =
+      is.na(gene_symbol) |
+      nchar(gene_symbol) >= 1 & nchar(gene_symbol) <= 13 &
+      grepl("^[A-Za-z0-9]+$", gene_symbol),
+
+    QC_allele_symbol =
+      is.na(allele_symbol) |
+      nchar(allele_symbol) >= 10 & nchar(allele_symbol) <= 35 &
+      grepl("^[A-Za-z0-9<>\\(\\)]+$", allele_symbol),
+
+    QC_strain_name =
+      is.na(strain_name) |
+      strain_name %in% allowed_strain,
+
+    QC_parameter_stable_id =
+      is.na(parameter_stable_id) |
+      nchar(parameter_stable_id) >= 15 & nchar(parameter_stable_id) <= 20 &
+      grepl("^[A-Za-z0-9_-]+$", parameter_stable_id),
+
+    QC_parameter_name =
+      is.na(parameter_name) |
+      nchar(parameter_name) >= 2 & nchar(parameter_name) <= 200,
+
+    QC_p_value =
+      is.na(p_value) |
+      p_value >= 0 & p_value <= 1,
+
+    QC_mouse_life_stage =
+      is.na(mouse_life_stage) |
+      mouse_life_stage %in% allowed_life_stage,
+
+    QC_lacz =
+      if_all(starts_with("lacz_"), function(x) {
+        is.na(x) | x %in% allowed_lacz})
+  )
+      
+   
+```
+
+```{r}
+QC %>%
+  mutate(pass = if_all(starts_with("QC"), function(x) x==TRUE )) %>%
+  count(pass)
+```
+
