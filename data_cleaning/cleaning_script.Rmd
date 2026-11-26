@@ -16,9 +16,8 @@ library(tidyverse)
 Make a list called 'files' of all the csv files
 ```{r}
 files <- list.files("group8_data", pattern = "\\.csv$", full.names = TRUE)
+length(files)
 ```
-
-
 
 - Search through list for everything in column 1 (V1) of each file
 - These entries will become column names in final database so need to make sure     they match
@@ -121,8 +120,7 @@ edited_file <- sub(
   fixed = TRUE)
 
 fixed_file2 <- sub(
-  "\\.csv$", "_fixed.csv",
-  "group8_data/an5748428158.csv")
+  "\\.csv$", "_fixed.csv", "group8_data/an5748428158.csv")
 
 writeLines(edited_file, fixed_file2)
 
@@ -544,7 +542,7 @@ df %>%
   filter(grepl("[^A-Za-z0-9_]", parameter_stable_id))
 
 #remove any incorrect symbols
-df$parameter_stable_id <- gsub("[^A-Za-z0-9_ -]", "", df$parameter_stable_id)
+df$parameter_stable_id <- gsub("[^A-Za-z0-9_-]", "", df$parameter_stable_id)
 
 #remove any '-' not in 'M-G-P'
 df$parameter_stable_id <- ifelse(
@@ -552,7 +550,7 @@ df$parameter_stable_id <- ifelse(
   paste0("M-G-P", gsub("-", "", substring(df$parameter_stable_id, 6))),
   gsub("-", "", df$parameter_stable_id))
 
-#remove any multiples of '_'
+#remove any '_' at start
 df$parameter_stable_id <- sub("^_+", "", df$parameter_stable_id)
 
 #capitalise letters
@@ -646,6 +644,16 @@ df <- df %>%
   
 
 ```
+```{r}
+#check every ID matches format
+df %>%
+  filter(!is.na(parameter_stable_id), !grepl(valid_pattern, parameter_stable_id)) %>%
+  count(parameter_stable_id)
+
+#1 ID = 1 parameter name 
+df %>% distinct(parameter_stable_id, parameter_name) %>%
+  count(parameter_stable_id) %>% filter(n > 1) #only thing with multiples are lines with 'NA'
+```
 
 
 mouse_life_stage
@@ -680,6 +688,7 @@ allel_symbol
 - needs () and <>
 
 ```{r}
+
 sum(is.na(df$allele_symbol))
 
 df %>% 
@@ -706,11 +715,6 @@ df$allele_symbol <- str_replace(df$allele_symbol, "^.", toupper)
 df %>%
   distinct(allele_symbol)
 
-#standardise capitalisation of 'KOMP', 'EUCOMM' and 'NCOM'
-df$allele_symbol <- str_replace_all(df$allele_symbol, regex("komp", ignore_case = TRUE), "KOMP")
-df$allele_symbol <- str_replace_all(df$allele_symbol, regex("eucomm", ignore_case = TRUE), "EUCOMM")
-df$allele_symbol <- str_replace_all(df$allele_symbol, regex("ncom", ignore_case = TRUE), "NCOM")
-
 #checks missing brackets or incorrect placing
 df %>%
   filter(!is.na(allele_symbol)) %>%
@@ -718,6 +722,13 @@ df %>%
 
 # Remove extra brackets - remove all and then insert back into place
 df$allele_symbol <- gsub("[()]", "", df$allele_symbol)
+
+
+#standardise capitalisation of 'KOMP', 'EUCOMM' and 'NCOM'
+df$allele_symbol <- str_replace_all(df$allele_symbol, regex("komp", ignore_case = TRUE), "KOMP")
+df$allele_symbol <- str_replace_all(df$allele_symbol, regex("eucomm", ignore_case = TRUE), "EUCOMM")
+df$allele_symbol <- str_replace_all(df$allele_symbol, regex("ncom", ignore_case = TRUE), "NCOM")
+
 
 df$allele_symbol <- gsub("KOMP", "(KOMP)", df$allele_symbol)
 df$allele_symbol <- gsub("EUCOMM", "(EUCOMM)", df$allele_symbol)
@@ -734,16 +745,39 @@ df %>%
   distinct(allele_symbol) %>%
   arrange(allele_lower)
 
+#check what comes between '<' and '('
+count_starts <- df %>%
+  filter(!is.na(allele_symbol)) %>%
+  mutate(start = str_extract(allele_symbol, "(?<=<)[^(>]+")) %>%
+  filter(!is.na(start)) %>%
+  count(start, sort = TRUE)
+
+print(count_starts, n=30)
+
+#make lower case 
+df$allele_symbol <- str_replace_all(df$allele_symbol, "TM", "tm")
+df$allele_symbol <- str_replace(
+  df$allele_symbol,
+  "(?<=<tm[0-9])[A-Z]",
+  ~ str_to_lower(.x)
+)
+
+#edit back the '.' into correct places
+df$allele_symbol <- str_replace_all(df$allele_symbol, regex("(?<=<)tm11(?=[(>])", ignore_case = TRUE), "tm1.1")
+
+df$allele_symbol <- str_replace_all(df$allele_symbol, regex("(?<=<)tm1e1(?=[(>])", ignore_case = TRUE), "tm1e.1")
+
+df$allele_symbol <- str_replace_all(df$allele_symbol, regex("(?<=<)tm21(?=[(>])", ignore_case = TRUE), "tm2.1")
+
+df$allele_symbol <- str_replace_all(df$allele_symbol, regex("(?<=<)tm2e1(?=[(>])", ignore_case = TRUE), "tm2e.1")
+
+df$allele_symbol <- str_replace_all(df$allele_symbol, regex("(?<=<)tm2e1(?=[(>])", ignore_case = TRUE), "tm2e.1")
+
+
 #standardise capitalisation between ')' and '>'
 df$allele_symbol <- str_replace(
   df$allele_symbol,
   "(?<=\\)).*?(?=>)",
-  str_to_title)
-
-#standardise capitalisation between '<' and '('
-df$allele_symbol <- str_replace(
-  df$allele_symbol,
-  "(?<=<).*?(?=\\()",
   str_to_title)
 
 ```
