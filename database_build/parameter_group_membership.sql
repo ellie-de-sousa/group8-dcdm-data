@@ -1,0 +1,132 @@
+-- weight
+INSERT INTO parameter_group_membership (parameterId, group_id)
+SELECT parameterId, 1
+FROM parameter
+WHERE LOWER(parameter_name) LIKE '%weight%'
+AND LOWER(parameter_name) NOT LIKE '%grip strength%'
+AND SUBSTRING_INDEX(procedure_id, '_', -1) <> 'EXD';
+
+-- images
+INSERT INTO parameter_group_membership (parameterId, group_id)
+SELECT parameterId, 2
+FROM parameter
+WHERE SUBSTRING_INDEX(procedure_id, '_', -1)
+    IN ('XRY', 'EMA', 'EML', 'EMO', 'EOL', 'MAA', 'EYE')
+OR LOWER(parameter_name) LIKE '%image%';
+
+-- brain
+INSERT INTO parameter_group_membership (parameterId, group_id)
+SELECT parameterId, 3
+FROM parameter
+WHERE LOWER(parameter_name) REGEXP
+    'brain|\\b(cerebellum|cerebral|hippocampus|thalamus|hypothalamus)\\b';
+
+-- immune
+INSERT INTO parameter_group_membership (parameterId, group_id)
+SELECT parameterId, 4
+FROM parameter
+WHERE SUBSTRING_INDEX(procedure_id, '_', -1) = 'IMM'
+OR LOWER(parameter_name) REGEXP
+    '\\b(leukocytes?|lymphocytes?|monocytes?|neutrophils?|eosinophils?|macrophages?|b cell|nk)\\b';
+
+-- cardiovascular
+INSERT INTO parameter_group_membership (parameterId, group_id)
+SELECT parameterId, 5
+FROM parameter
+WHERE (
+    SUBSTRING_INDEX(procedure_id, '_', -1)
+        IN ('ECG', 'ECH', 'HWT')
+    OR LOWER(parameter_name) REGEXP
+        '\\b(heart|cardiac|cardiovascular|aorta|aortic|atrium|atrial)\\b'
+)
+AND SUBSTRING_INDEX(procedure_id, '_', -1) <> 'EXD';
+
+-- bone
+INSERT INTO parameter_group_membership (parameterId, group_id)
+SELECT parameterId, 6
+FROM parameter
+WHERE (
+    SUBSTRING_INDEX(procedure_id, '_', -1) = 'XRY'
+    OR LOWER(parameter_name) REGEXP
+        '\\b(bone|femur|tibia|vertebra|skull|rib|mineral)\\b'
+)
+AND LOWER(parameter_name) NOT LIKE '%marrow%'
+AND LOWER(parameter_name) NOT LIKE '%optic nerve%'
+AND LOWER(parameter_name) NOT LIKE '%corneal%'
+AND LOWER(parameter_name) NOT LIKE '%normalised against tibia%';
+
+-- metabolism
+INSERT INTO parameter_group_membership (parameterId, group_id)
+SELECT parameterId, 7
+FROM parameter
+WHERE (
+    SUBSTRING_INDEX(procedure_id, '_', -1)
+        IN ('IPG', 'INS', 'CAL')
+    OR LOWER(parameter_name) REGEXP
+        '\\b(glucose|insulin|cholesterol|triglyceride)\\b'
+)
+AND SUBSTRING_INDEX(procedure_id, '_', -1) <> 'EXD';
+
+-- behaviour
+INSERT INTO parameter_group_membership (parameterId, group_id)
+SELECT parameterId, 8
+FROM parameter
+WHERE SUBSTRING_INDEX(procedure_id, '_', -1)
+    IN ('OFD', 'YMZ', 'FEA', 'LDT', 'ACS');
+
+-- Additional parameters from other pipelines
+
+-- images
+INSERT INTO parameter_group_membership (parameterId, group_id)
+SELECT parameterId, 2
+FROM parameter
+WHERE procedure_id IS NULL
+AND (
+    SUBSTRING_INDEX(parameterId, '_', 2)
+        IN ('ESLIM_006', 'M-G-P_006', 'ESLIM_014', 'M-G-P_014')
+    OR SUBSTRING_INDEX(SUBSTRING_INDEX(parameterId, '_', 2), '_', -1)
+        IN ('XRY', 'EMA', 'EML', 'EMO', 'EOL', 'MAA', 'EYE')
+    OR LOWER(parameter_name) LIKE '%image%'
+);
+
+-- bone
+INSERT INTO parameter_group_membership (parameterId, group_id)
+SELECT parameterId, 6
+FROM parameter
+WHERE procedure_id IS NULL
+AND (
+    SUBSTRING_INDEX(parameterId, '_', 2)
+        IN ('ESLIM_006', 'M-G-P_006')
+    OR SUBSTRING_INDEX(SUBSTRING_INDEX(parameterId, '_', 2), '_', -1) = 'XRY'
+    OR LOWER(parameter_name) REGEXP
+        '\\b(bone|femur|tibia|vertebra|skull|rib|mineral)\\b'
+)
+AND LOWER(parameter_name) NOT LIKE '%marrow%'
+AND LOWER(parameter_name) NOT LIKE '%optic nerve%'
+AND LOWER(parameter_name) NOT LIKE '%corneal%'
+AND LOWER(parameter_name) NOT LIKE '%normalised against tibia%';
+
+-- immune
+INSERT INTO parameter_group_membership (parameterId, group_id)
+SELECT parameterId, 4
+FROM parameter
+WHERE procedure_id IS NULL
+AND (
+    SUBSTRING_INDEX(SUBSTRING_INDEX(parameterId, '_', 2), '_', -1)
+        IN ('IMM', 'MLN', 'PBI', 'BMI')
+    OR SUBSTRING_INDEX(parameterId, '_', 2) = 'ESLIM_018'
+    OR LOWER(parameter_name) REGEXP
+        '\\b(leukocytes?|lymphocytes?|monocytes?|neutrophils?|eosinophils?|macrophages?|b cell|nk)\\b'
+);
+
+-- behaviour
+INSERT INTO parameter_group_membership (parameterId, group_id)
+SELECT parameterId, 8
+FROM parameter
+WHERE procedure_id IS NULL
+AND (
+    SUBSTRING_INDEX(parameterId, '_', 2)
+        IN ('ESLIM_007', 'M-G-P_007', 'ESLIM_011')
+    OR SUBSTRING_INDEX(SUBSTRING_INDEX(parameterId, '_', 2), '_', -1)
+        IN ('OFD', 'YMZ', 'FEA', 'LDT', 'ACS')
+);
