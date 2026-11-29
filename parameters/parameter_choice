@@ -1,1 +1,27 @@
+This explains how the 8 parameter groups were chosen in parameters_choice.rmd. The groups are made in SQL, using the rules worked out here.
+
+## The groups
+1. Weight
+2. images
+3. brain
+4. immune 
+5. cardiovascular 
+6. bone
+7. metabolsim
+8. behaviour
+
+## How are parameter gets grouped
+1. whole test: the procedure measures that body system, so every parameter in it goes in. For example, immunophenotyping only measures immune cells, so the whole test goes into immune.
+2. keyword: parameters own name contains group words, so only that parameter goes in. this is used when only some parameters in a test belong to the group. 
+
+so, a whole test takes every parameter in the test whereas a keyword only looks at each parameter's own name. while keywords are more precise, they miss parameters that does use the keyword which is why both methods were used.
+
+## What was done
+1. **find the keywords**: splits every parameter name into single words. the keywords for eacah groupwere picked from this list, so they come from words that are in the data and not guessed.
+2. **found the whole tests**: list all 51 tests, then search for the test names for each group.
+3. **check the keywords**: run each groups keywords on the paramters name. lists the names matches. this is to identify whether a keywords picks up the wrong parameters.
+4. **check parameters from other centres**: the main data has 1,043 paramaters that aren't in the parameter file. SQL works a test from the last part of the code. this counts how many of each test names are the same as the IMPC whole tests
+
+all keywords and exclusions were found in R. the words came from the wordcounts. in SQL, the keywords are wrapped in \b, so they only match whole words. 
+
 
