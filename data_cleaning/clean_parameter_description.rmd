@@ -4,7 +4,7 @@ format: html
 editor: visual
 ---
 
-This script cleans the `IMPC_parameter_description.txt`, the file responsible for turning a parameter code into a readable name. Run this script before `clean_procedure.rmd`, which reads its output.
+This script cleans the IMPC_parameter_description.txt, the file responsible for turning a parameter code into a readable name. Run this script before clean_procedure.rmd, which reads its output.
 
 **Load packages and make the function used to count space**
 
