@@ -1,0 +1,49 @@
+"mouse_symbol","procedure_id","procedure_name","parameter_count"
+Gjc1,,Unknown,5
+Gjc1,IMPC_ABR,Auditory Brain Stem Response,4
+Gjc1,IMPC_CBC,Clinical Chemistry,7
+Gjc1,IMPC_CSD,Combined SHIRPA and Dysmorphology,18
+Gjc1,IMPC_DXA,Body Composition (DEXA lean/fat),3
+Gjc1,IMPC_ECG,Electrocardiogram (ECG),1
+Gjc1,IMPC_EVM,Viability E12.5 Secondary Screen,1
+Gjc1,IMPC_EYE,Eye Morphology,9
+Gjc1,IMPC_GEL,Gross Morphology Embryo E9.5,10
+Gjc1,IMPC_GEM,Gross Morphology Embryo E12.5,8
+Gjc1,IMPC_GPL,Gross Morphology Placenta E9.5,3
+Gjc1,IMPC_GRS,Grip Strength,2
+Gjc1,IMPC_HEM,Hematology,10
+Gjc1,IMPC_HWT,Heart Weight,1
+Gjc1,IMPC_INS,Insulin Blood Level,1
+Gjc1,IMPC_IPG,Intraperitoneal glucose tolerance test (IPGTT),2
+Gjc1,IMPC_OFD,Open Field,3
+Gjc1,IMPC_VIA,Viability Primary Screen,1
+Gjc1,IMPC_XRY,X-ray,3
+Grin3b,IMPC_ABR,Auditory Brain Stem Response,2
+Grin3b,IMPC_ACS,Acoustic Startle and Pre-pulse Inhibition (PPI),3
+Grin3b,IMPC_CBC,Clinical Chemistry,8
+Grin3b,IMPC_CSD,Combined SHIRPA and Dysmorphology,24
+Grin3b,IMPC_DXA,Body Composition (DEXA lean/fat),6
+Grin3b,IMPC_ECG,Electrocardiogram (ECG),3
+Grin3b,IMPC_EYE,Eye Morphology,15
+Grin3b,IMPC_GRS,Grip Strength,2
+Grin3b,IMPC_HEM,Hematology,13
+Grin3b,IMPC_HWT,Heart Weight,1
+Grin3b,IMPC_XRY,X-ray,11
+Junb,IMPC_GEM,Gross Morphology Embryo E12.5,1
+Prkab2,,Unknown,3
+Prkab2,IMPC_ABR,Auditory Brain Stem Response,4
+Prkab2,IMPC_ACS,Acoustic Startle and Pre-pulse Inhibition (PPI),5
+Prkab2,IMPC_CBC,Clinical Chemistry,10
+Prkab2,IMPC_CSD,Combined SHIRPA and Dysmorphology,25
+Prkab2,IMPC_DXA,Body Composition (DEXA lean/fat),1
+Prkab2,IMPC_EVO,Viability E14.5-E15.5 Secondary Screen,1
+Prkab2,IMPC_EYE,Eye Morphology,13
+Prkab2,IMPC_FER,Fertility of Homozygous Knock-out Mice,1
+Prkab2,IMPC_GRS,Grip Strength,3
+Prkab2,IMPC_HEM,Hematology,12
+Prkab2,IMPC_IPG,Intraperitoneal glucose tolerance test (IPGTT),1
+Prkab2,IMPC_OFD,Open Field,11
+Prkab2,IMPC_PAT,Gross Pathology and Tissue Collection,5
+Prkab2,IMPC_VIA,Viability Primary Screen,1
+Prkab2,IMPC_XRY,X-ray,8
+Twf1,,Unknown,81

@@ -1,0 +1,8 @@
+"mouse_symbol","gene_accession_id","allele_symbol","strain_name"
+Gjc1,MGI:95718,Gjc1<tm1.1(KOMP)Vlcg>,C57BL/6NCrl
+Grin3b,MGI:2150393,Grin3b<tm1b(KOMP)Wtsi>,C57BL/6NTac
+Grin3b,MGI:2150393,,C57BL/6NTac
+Junb,MGI:96647,Junb<tm1b(EUCOMM)Hmgu>,C57BL/6N
+Prkab2,MGI:1336185,Prkab2<tm1b(EUCOMM)Hmgu>,C57BL/6NTac
+Prkab2,MGI:1336185,,C57BL/6NTac
+Twf1,MGI:1100520,Twf1<tm1a(EUCOMM)Wtsi>,C57BL/6N

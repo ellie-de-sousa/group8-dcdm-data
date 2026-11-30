@@ -1,0 +1,86 @@
+"mouse_symbol","tissue_name","expression_value","record_count"
+Gjc1,blood,,1
+Gjc1,blood,No data,93
+Gjc1,blood,no expression,94
+Gjc1,brain,,1
+Gjc1,brain,expression,187
+Gjc1,colon,,2
+Gjc1,colon,expression,94
+Gjc1,colon,No data,92
+Gjc1,eye,expression,94
+Gjc1,eye,no expression,94
+Gjc1,heart,,2
+Gjc1,heart,expression,93
+Gjc1,heart,tissue not available,93
+Gjc1,kidney,,2
+Gjc1,kidney,expression,186
+Gjc1,liver,,2
+Gjc1,liver,no expression,186
+Gjc1,lung,,1
+Gjc1,lung,expression,187
+Gjc1,skeletal_muscle,,1
+Gjc1,skeletal_muscle,no expression,93
+Gjc1,skeletal_muscle,tissue not available,94
+Gjc1,skin,,1
+Gjc1,skin,expression,187
+Gjc1,vascular_system,,1
+Gjc1,vascular_system,expression,93
+Gjc1,vascular_system,tissue not available,94
+Grin3b,blood,,1
+Grin3b,blood,No data,88
+Grin3b,brain,expression,89
+Grin3b,colon,No data,89
+Grin3b,eye,no expression,89
+Grin3b,heart,no expression,89
+Grin3b,kidney,no expression,89
+Grin3b,liver,,1
+Grin3b,liver,no expression,88
+Grin3b,lung,,1
+Grin3b,lung,no expression,88
+Grin3b,skeletal_muscle,no expression,89
+Grin3b,skin,no expression,89
+Grin3b,vascular_system,,1
+Grin3b,vascular_system,no expression,88
+Junb,blood,No data,1
+Junb,brain,expression,1
+Junb,colon,No data,1
+Junb,eye,tissue not available,1
+Junb,heart,expression,1
+Junb,kidney,expression,1
+Junb,liver,expression,1
+Junb,lung,expression,1
+Junb,skeletal_muscle,expression,1
+Junb,skin,expression,1
+Junb,vascular_system,expression,1
+Prkab2,blood,,2
+Prkab2,blood,No data,106
+Prkab2,brain,,1
+Prkab2,brain,expression,107
+Prkab2,colon,No data,108
+Prkab2,eye,expression,108
+Prkab2,heart,expression,108
+Prkab2,kidney,,1
+Prkab2,kidney,expression,107
+Prkab2,liver,,1
+Prkab2,liver,no expression,107
+Prkab2,lung,expression,108
+Prkab2,skeletal_muscle,no expression,108
+Prkab2,skin,no expression,108
+Prkab2,vascular_system,expression,108
+Twf1,blood,No data,83
+Twf1,brain,,1
+Twf1,brain,no expression,82
+Twf1,colon,,1
+Twf1,colon,No data,82
+Twf1,eye,no expression,83
+Twf1,heart,no expression,83
+Twf1,kidney,,1
+Twf1,kidney,ambiguous,82
+Twf1,liver,no expression,83
+Twf1,lung,,2
+Twf1,lung,no expression,81
+Twf1,skeletal_muscle,No data,83
+Twf1,skin,,2
+Twf1,skin,expression,81
+Twf1,vascular_system,,1
+Twf1,vascular_system,No data,82

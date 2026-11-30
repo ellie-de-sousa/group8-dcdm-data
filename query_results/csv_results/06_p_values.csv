@@ -1,0 +1,470 @@
+"mouse_symbol","analysis_id","allele_symbol","parameterId","parameter_name","p_value"
+Gjc1,an8217239578,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EVM_001_001,Outcome,0.0
+Gjc1,an9245770914,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_006_001,Pericardium Morphology,0.0
+Gjc1,an9470208212,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EVM_001_001,Outcome,0.0
+Gjc1,an6743470173,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_006_001,Pericardium Morphology,0.0
+Gjc1,an2302504358,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_IPG_010_001,Fasted blood glucose concentration,0.011354413
+Gjc1,an4003930045,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_IPG_010_001,Fasted blood glucose concentration,0.011354413
+Gjc1,an8299609924,Gjc1<tm1.1(KOMP)Vlcg>,UCD_OWT_029_001,Body length,0.018160212
+Gjc1,an9561241360,Gjc1<tm1.1(KOMP)Vlcg>,UCD_OWT_029_001,Body length,0.018160212
+Gjc1,an5623752923,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_ABR_006_001,"12kHz-evoked ABR Threshold",0.027027027
+Gjc1,an1214824583,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_ABR_006_001,"12kHz-evoked ABR Threshold",0.027027027
+Gjc1,an1123958859,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_ABR_008_001,"18kHz-evoked ABR Threshold",0.032085561
+Gjc1,an9416483958,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_ABR_008_001,"18kHz-evoked ABR Threshold",0.032085561
+Gjc1,an2555712647,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_ABR_002_001,Click-evoked ABR threshold,0.053475936
+Gjc1,an3487702376,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_ABR_010_001,"24kHz-evoked ABR Threshold",0.053475936
+Gjc1,an4463050877,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_ABR_010_001,"24kHz-evoked ABR Threshold",0.053475936
+Gjc1,an4085650316,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_ABR_002_001,Click-evoked ABR threshold,0.053475936
+Gjc1,an6618802808,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_030_001,Neutrophil cell count,0.095713166
+Gjc1,an6571748918,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_030_001,Neutrophil cell count,0.095713166
+Gjc1,an1839005749,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CBC_018_001,Glucose,0.164873909
+Gjc1,an6538768374,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CBC_018_001,Glucose,0.164873909
+Gjc1,an6437619537,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_027_001,Red blood cell distribution width,0.199667719
+Gjc1,an2965582058,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_027_001,Red blood cell distribution width,0.199667719
+Gjc1,an1940484445,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HWT_008_001,Heart weight,0.200749041
+Gjc1,an6151063193,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HWT_008_001,Heart weight,0.200749041
+Gjc1,an7182103697,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_OFD_017_001,Center average speed,0.20602072
+Gjc1,an4767204947,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_OFD_017_001,Center average speed,0.20602072
+Gjc1,an3073024279,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CBC_007_001,Albumin,0.210214013
+Gjc1,an8102698204,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CBC_007_001,Albumin,0.210214013
+Gjc1,an4249996919,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EYE_003_001,Eye Hemorrhage or Blood Presence,0.26610431
+Gjc1,an7047855684,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EYE_003_001,Eye Hemorrhage or Blood Presence,0.26610431
+Gjc1,an3059667283,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CBC_005_001,Creatinine,0.276248675
+Gjc1,an4817177594,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CBC_005_001,Creatinine,0.276248675
+Gjc1,an4924863492,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_DXA_004_001,Bone Mineral Density (excluding skull),0.287916812
+Gjc1,an8742111409,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_DXA_004_001,Bone Mineral Density (excluding skull),0.287916812
+Gjc1,an2598602596,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_DXA_003_001,Lean mass,0.303712473
+Gjc1,an2223258732,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_DXA_003_001,Lean mass,0.303712473
+Gjc1,an7687236671,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_029_001,Neutrophil differential count,0.328363886
+Gjc1,an6501651363,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_029_001,Neutrophil differential count,0.328363886
+Gjc1,an6074739496,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CBC_004_001,Urea (Blood Urea Nitrogen - BUN),0.334913996
+Gjc1,an7998387835,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CBC_004_001,Urea (Blood Urea Nitrogen - BUN),0.334913996
+Gjc1,an5749425818,Gjc1<tm1.1(KOMP)Vlcg>,UCD_OWT_020_001,Right testis weight,0.368426674
+Gjc1,an8639796862,Gjc1<tm1.1(KOMP)Vlcg>,UCD_OWT_020_001,Right testis weight,0.368426674
+Gjc1,an8556982070,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_036_001,Eosinophil cell count,0.370656202
+Gjc1,an6608965764,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_036_001,Eosinophil cell count,0.370656202
+Gjc1,an7067639025,Gjc1<tm1.1(KOMP)Vlcg>,UCD_OWT_012_001,Right lung weight,0.398719253
+Gjc1,an4663664621,Gjc1<tm1.1(KOMP)Vlcg>,UCD_OWT_012_001,Right lung weight,0.398719253
+Gjc1,an1836391830,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GRS_011_001,Forelimb and hindlimb grip strength normalised against body weight,0.399381748
+Gjc1,an2993146756,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GRS_011_001,Forelimb and hindlimb grip strength normalised against body weight,0.399381748
+Gjc1,an2557545557,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_DXA_006_001,Body length,0.450802451
+Gjc1,an9961240775,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_DXA_006_001,Body length,0.450802451
+Gjc1,an6928307273,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CBC_008_001,Total bilirubin,0.46873002
+Gjc1,an3992989553,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CBC_008_001,Total bilirubin,0.46873002
+Gjc1,an6243109741,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_ECG_007_001,QRS,0.470033885
+Gjc1,an6968288579,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_ECG_007_001,QRS,0.470033885
+Gjc1,an6078563496,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_OFD_012_001,Periphery permanence time,0.513599895
+Gjc1,an3622256312,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_OFD_012_001,Periphery permanence time,0.513599895
+Gjc1,an7475521916,Gjc1<tm1.1(KOMP)Vlcg>,UCD_OWT_011_001,Left lung weight,0.518497269
+Gjc1,an2149751638,Gjc1<tm1.1(KOMP)Vlcg>,UCD_OWT_011_001,Left lung weight,0.518497269
+Gjc1,an9055577665,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_007_001,Mean cell hemoglobin concentration,0.587639004
+Gjc1,an6807188693,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_007_001,Mean cell hemoglobin concentration,0.587639004
+Gjc1,an5889371568,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_038_001,Basophil differential count,0.59055396
+Gjc1,an6164964637,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_038_001,Basophil differential count,0.59055396
+Gjc1,an3345727157,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CBC_058_001,Cholesterol ratio,0.636001743
+Gjc1,an8650627262,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CBC_058_001,Cholesterol ratio,0.636001743
+Gjc1,an8855725913,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_INS_001_001,Insulin,0.637216503
+Gjc1,an5196786598,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_INS_001_001,Insulin,0.637216503
+Gjc1,an8869262043,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_035_001,Eosinophil differential count,0.660239147
+Gjc1,an9738905667,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_035_001,Eosinophil differential count,0.660239147
+Gjc1,an1420786630,Gjc1<tm1.1(KOMP)Vlcg>,UCD_OWT_004_001,Left kidney,0.671441751
+Gjc1,an1112314300,Gjc1<tm1.1(KOMP)Vlcg>,UCD_OWT_004_001,Left kidney,0.671441751
+Gjc1,an4018111548,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_006_001,Mean corpuscular hemoglobin,0.701477808
+Gjc1,an7135003873,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_006_001,Mean corpuscular hemoglobin,0.701477808
+Gjc1,an6857177976,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_002_001,Red blood cell count,0.81043227
+Gjc1,an5635871059,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_002_001,Red blood cell count,0.81043227
+Gjc1,an3960142200,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_004_001,Hematocrit,0.813755451
+Gjc1,an9226998349,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_HEM_004_001,Hematocrit,0.813755451
+Gjc1,an4684518449,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_OFD_013_001,Periphery average speed,0.816394148
+Gjc1,an2135741764,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_OFD_013_001,Periphery average speed,0.816394148
+Gjc1,an6001651393,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GRS_008_001,Forelimb grip strength measurement mean,0.874116186
+Gjc1,an4454465530,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GRS_008_001,Forelimb grip strength measurement mean,0.874116186
+Gjc1,an9673298982,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_IPG_011_001,Initial response to glucose challenge,0.876008355
+Gjc1,an6070534624,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_IPG_011_001,Initial response to glucose challenge,0.876008355
+Gjc1,an1521481824,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CBC_012_001,Aspartate aminotransferase,0.990215701
+Gjc1,an4465936887,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CBC_012_001,Aspartate aminotransferase,0.990215701
+Gjc1,an7032280813,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEM_032_001,Liver Size,1.0
+Gjc1,an7134481559,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEM_062_001,Craniofacial morphology,1.0
+Gjc1,an7380507958,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEM_026_002,Blebs,1.0
+Gjc1,an1188931746,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_008_001,Coat - color pattern - back,1.0
+Gjc1,an1207297145,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEM_025_002,Pallor,1.0
+Gjc1,an7422976038,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_011_001,Coat - hair distribution - back,1.0
+Gjc1,an7580469303,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_XRY_012_001,Pelvis,1.0
+Gjc1,an7696207485,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_XRY_012_001,Pelvis,1.0
+Gjc1,an7712947832,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_048_002,Forelimb digit - shape,1.0
+Gjc1,an7736337335,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_036_002,Pallor,1.0
+Gjc1,an1294901168,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_019_001,Chorioallantoic fusion,1.0
+Gjc1,an7801727484,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_006_001,Pericardium Morphology,1.0
+Gjc1,an7957025881,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_030_001,Hindbrain,1.0
+Gjc1,an8009724125,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_004_001,Tail - morphology,1.0
+Gjc1,an8028701844,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_005_001,Coat - color - back,1.0
+Gjc1,an1651551174,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_036_001,Startle response,1.0
+Gjc1,an4488522226,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_009_001,Coat - color pattern - head,1.0
+Gjc1,an1692297955,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_052_002,Forelimb nail - length,1.0
+Gjc1,an8173289582,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_051_002,Hindlimb nail - number,1.0
+Gjc1,an1701569985,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GPL_004_001,Placenta Size,1.0
+Gjc1,an8357327719,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEM_027_001,Limb Bud Morphology,1.0
+Gjc1,an8417220704,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GPL_004_001,Placenta Size,1.0
+Gjc1,an1771553225,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEM_025_002,Pallor,1.0
+Gjc1,an5890701555,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_028_001,Forebrain,1.0
+Gjc1,an5080132977,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_027_001,Neural tube closure,1.0
+Gjc1,an1890481828,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_036_002,Pallor,1.0
+Gjc1,an8430279534,Gjc1<tm1.1(KOMP)Vlcg>,,,1.0
+Gjc1,an8462250068,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_070_001,Lower teeth appearance,1.0
+Gjc1,an8557030528,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EYE_011_001,Pupil Position,1.0
+Gjc1,an8590481660,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_XRY_003_001,Maxilla/Pre-maxilla,1.0
+Gjc1,an4535634367,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEM_036_001,Neural Tube Closure,1.0
+Gjc1,an7342883958,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_051_002,Hindlimb nail - number,1.0
+Gjc1,an8785358731,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_046_001,Forelimb digit - size,1.0
+Gjc1,an8895776740,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GPL_003_001,Placenta Vasculature,1.0
+Gjc1,an8917882418,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_052_002,Forelimb nail - length,1.0
+Gjc1,an5764485852,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEM_026_002,Blebs,1.0
+Gjc1,an2034131834,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_028_001,Snout size,1.0
+Gjc1,an8943092805,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEM_036_001,Neural Tube Closure,1.0
+Gjc1,an2122149774,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_044_002,Forelimb digit - number,1.0
+Gjc1,an4588879339,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_XRY_001_001,Skull shape,1.0
+Gjc1,an1013885329,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_005_001,Coat - color - back,1.0
+Gjc1,an5243150400,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EYE_008_001,Corneal opacity,1.0
+Gjc1,an2237051882,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_XRY_001_001,Skull shape,1.0
+Gjc1,an9000980101,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GPL_001_001,Placenta Development,1.0
+Gjc1,an9115447387,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEM_019_001,Embryo Size,1.0
+Gjc1,an9265223433,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_063_001,Delayed embryonic development,1.0
+Gjc1,an9507992918,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EYE_011_001,Pupil Position,1.0
+Gjc1,an9564361699,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEM_062_001,Craniofacial morphology,1.0
+Gjc1,an2328184510,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEM_068_001,Forebrain morphology,1.0
+Gjc1,an9876139706,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_036_001,Startle response,1.0
+Gjc1,an2422809726,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_054_002,Forelimb nail - shape,1.0
+Gjc1,an2451994502,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_027_001,Neural tube closure,1.0
+Gjc1,an2540872044,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GPL_004_001,Placenta Size,1.0
+Gjc1,an4523078741,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_019_001,Chorioallantoic fusion,1.0
+Gjc1,an2648194914,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GPL_004_001,Placenta Size,1.0
+Gjc1,an2722737371,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_070_001,Lower teeth appearance,1.0
+Gjc1,an2732750936,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_029_001,Midbrain,1.0
+Gjc1,an5718223694,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EYE_008_001,Corneal opacity,1.0
+Gjc1,an2920400810,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GPL_003_001,Placenta Vasculature,1.0
+Gjc1,an2929031475,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_006_001,Coat - color - head,1.0
+Gjc1,an2949990105,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_030_001,Hindbrain,1.0
+Gjc1,an3015620202,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_002_001,Tail - length,1.0
+Gjc1,an3039543444,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EYE_015_001,Iris Pigmentation,1.0
+Gjc1,an3066646058,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_044_002,Forelimb digit - number,1.0
+Gjc1,an2132669974,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EYE_015_001,Iris Pigmentation,1.0
+Gjc1,an3111015037,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_012_001,Coat - hair distribution - head,1.0
+Gjc1,an3268401799,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_VIA_066_001,Heterozygous animals viability,1.0
+Gjc1,an5589211975,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_032_001,Embryo Size,1.0
+Gjc1,an3273765742,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_008_001,Coat - color pattern - back,1.0
+Gjc1,an5112276600,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_XRY_003_001,Maxilla/Pre-maxilla,1.0
+Gjc1,an5519968209,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_028_001,Forebrain,1.0
+Gjc1,an5516302877,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EYE_012_001,Pupil Shape,1.0
+Gjc1,an3484870947,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_078_001,Vocalization,1.0
+Gjc1,an5194084428,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_063_001,Delayed embryonic development,1.0
+Gjc1,an3566908268,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GPL_001_001,Placenta Development,1.0
+Gjc1,an3619808095,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EYE_083_001,Vitreous,1.0
+Gjc1,an3760473627,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_028_001,Snout size,1.0
+Gjc1,an3802203033,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_VIA_066_001,Heterozygous animals viability,1.0
+Gjc1,an4792960798,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_046_001,Forelimb digit - size,1.0
+Gjc1,an3864147670,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EYE_027_001,Persistence of hyaloid vascular system,1.0
+Gjc1,an4837916070,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_006_001,Pericardium Morphology,1.0
+Gjc1,an3920518184,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEM_068_001,Forebrain morphology,1.0
+Gjc1,an3922676112,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_078_001,Vocalization,1.0
+Gjc1,an6269721843,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_056_001,Edema,1.0
+Gjc1,an3953763613,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEM_032_001,Liver Size,1.0
+Gjc1,an4093162052,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEM_019_001,Embryo Size,1.0
+Gjc1,an4130857956,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_012_001,Coat - hair distribution - head,1.0
+Gjc1,an4170126432,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EYE_010_001,Iris/Pupil,1.0
+Gjc1,an4205065414,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EYE_027_001,Persistence of hyaloid vascular system,1.0
+Gjc1,an4222240544,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_056_001,Edema,1.0
+Gjc1,an4288699713,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_054_002,Forelimb nail - shape,1.0
+Gjc1,an4337783552,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_004_001,Tail - morphology,1.0
+Gjc1,an4356423457,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EYE_092_002,Retina (combined),1.0
+Gjc1,an5269423740,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_009_001,Coat - color pattern - head,1.0
+Gjc1,an6179740060,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_032_001,Embryo Size,1.0
+Gjc1,an6236458798,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EYE_010_001,Iris/Pupil,1.0
+Gjc1,an6274130127,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EYE_092_002,Retina (combined),1.0
+Gjc1,an6527968985,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EYE_083_001,Vitreous,1.0
+Gjc1,an6605531936,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_048_002,Forelimb digit - shape,1.0
+Gjc1,an6762045028,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EYE_012_001,Pupil Shape,1.0
+Gjc1,an6996034215,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_011_001,Coat - hair distribution - back,1.0
+Gjc1,an7001465274,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_CSD_002_001,Tail - length,1.0
+Gjc1,an7002362142,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_029_001,Midbrain,1.0
+Gjc1,an9259882456,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEM_027_001,Limb Bud Morphology,
+Grin3b,an6103248520,,IMPC_CSD_033_001,Gait,0.00000000129972
+Grin3b,an4273006128,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CBC_002_001,Potassium,0.000053890389899
+Grin3b,an7706370388,Grin3b<tm1b(KOMP)Wtsi>,IMPC_XRY_033_001,Tibia length,0.000894360182801
+Grin3b,an7268001296,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CBC_014_001,Alkaline phosphatase,0.001397553
+Grin3b,an7262985192,Grin3b<tm1b(KOMP)Wtsi>,IMPC_HEM_034_001,Monocyte cell count,0.002073459
+Grin3b,an2729250330,Grin3b<tm1b(KOMP)Wtsi>,IMPC_HEM_039_001,Large Unstained Cell (LUC) count,0.002183231
+Grin3b,an2332098966,Grin3b<tm1b(KOMP)Wtsi>,IMPC_HEM_005_001,Mean cell volume,0.002524757
+Grin3b,an6865650046,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CBC_028_001,Creatine kinase,0.002801659
+Grin3b,an8788397108,Grin3b<tm1b(KOMP)Wtsi>,IMPC_HEM_033_001,Monocyte differential count,0.005631323
+Grin3b,an1997077251,Grin3b<tm1b(KOMP)Wtsi>,IMPC_ECG_006_001,PR,0.018265014
+Grin3b,an4719873094,Grin3b<tm1b(KOMP)Wtsi>,IMPC_ABR_012_001,"30kHz-evoked ABR Threshold",0.041916168
+Grin3b,an8067439518,Grin3b<tm1b(KOMP)Wtsi>,IMPC_ABR_010_001,"24kHz-evoked ABR Threshold",0.046511628
+Grin3b,an6283733870,Grin3b<tm1b(KOMP)Wtsi>,IMPC_HEM_032_001,Lymphocyte cell count,0.077483981
+Grin3b,an2251517558,Grin3b<tm1b(KOMP)Wtsi>,IMPC_HWT_008_001,Heart weight,0.090981094
+Grin3b,an5591629956,Grin3b<tm1b(KOMP)Wtsi>,IMPC_HEM_019_001,Mean platelet volume,0.105570033
+Grin3b,an3496181603,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_039_001,Limb grasp,0.132248705
+Grin3b,an4206621462,Grin3b<tm1b(KOMP)Wtsi>,IMPC_HEM_037_001,Basophil cell count,0.166558225
+Grin3b,an2966402102,Grin3b<tm1b(KOMP)Wtsi>,IMPC_HEM_006_001,Mean corpuscular hemoglobin,0.174888618
+Grin3b,an5097371794,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CBC_009_001,Calcium,0.185527014
+Grin3b,an2875729349,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CBC_012_001,Aspartate aminotransferase,0.309894579
+Grin3b,an8160074556,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_032_001,Locomotor activity,0.36338745
+Grin3b,an9698533869,Grin3b<tm1b(KOMP)Wtsi>,IMPC_HEM_008_001,Platelet count,0.366730206
+Grin3b,an2337148376,Grin3b<tm1b(KOMP)Wtsi>,IMPC_ECG_028_001,QT,0.401314804
+Grin3b,an3364018000,Grin3b<tm1b(KOMP)Wtsi>,IMPC_HEM_007_001,Mean cell hemoglobin concentration,0.47550874
+Grin3b,an4162283982,Grin3b<tm1b(KOMP)Wtsi>,IMPC_ECG_002_001,HR,0.479705316
+Grin3b,an7130214569,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CBC_004_001,Urea (Blood Urea Nitrogen - BUN),0.484197445
+Grin3b,an9863271512,Grin3b<tm1b(KOMP)Wtsi>,IMPC_GRS_008_001,Forelimb grip strength measurement mean,0.519818016
+Grin3b,an5718923756,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CBC_023_001,Alpha-amylase,0.585264317
+Grin3b,an2317152130,Grin3b<tm1b(KOMP)Wtsi>,IMPC_DXA_007_001,BMC/Body weight,0.644562259
+Grin3b,an5911526706,Grin3b<tm1b(KOMP)Wtsi>,IMPC_HEM_029_001,Neutrophil differential count,0.645739881
+Grin3b,an5066083828,Grin3b<tm1b(KOMP)Wtsi>,IMPC_HEM_036_001,Eosinophil cell count,0.659844128
+Grin3b,an1127803585,Grin3b<tm1b(KOMP)Wtsi>,,,0.670731922
+Grin3b,an3051883121,Grin3b<tm1b(KOMP)Wtsi>,IMPC_DXA_009_001,Fat/Body weight,0.718208512
+Grin3b,an6552481860,Grin3b<tm1b(KOMP)Wtsi>,IMPC_ACS_034_001,% Pre-pulse inhibition - PPI2,0.741112531
+Grin3b,an8196027493,Grin3b<tm1b(KOMP)Wtsi>,IMPC_GRS_009_001,Forelimb and hindlimb grip strength measurement mean,0.74271632
+Grin3b,an1052676610,Grin3b<tm1b(KOMP)Wtsi>,IMPC_DXA_003_001,Lean mass,0.778902235
+Grin3b,an4022728696,Grin3b<tm1b(KOMP)Wtsi>,IMPC_ACS_035_001,% Pre-pulse inhibition - PPI3,0.800364177
+Grin3b,an8664974795,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CBC_006_001,Total protein,0.804275921
+Grin3b,an2601994066,,IMPC_ACS_006_001,Response amplitude - S,0.855532477
+Grin3b,an7777328206,Grin3b<tm1b(KOMP)Wtsi>,IMPC_DXA_004_001,Bone Mineral Density (excluding skull),0.870088093
+Grin3b,an1527119662,Grin3b<tm1b(KOMP)Wtsi>,IMPC_DXA_002_001,Fat mass,0.903870953
+Grin3b,an3757156832,Grin3b<tm1b(KOMP)Wtsi>,IMPC_HEM_035_001,Eosinophil differential count,0.981936458
+Grin3b,an2788800050,Grin3b<tm1b(KOMP)Wtsi>,IMPC_DXA_005_001,Bone Mineral Content (excluding skull),0.987254495
+Grin3b,an8830354653,Grin3b<tm1b(KOMP)Wtsi>,IMPC_XRY_029_001,Syndactylism,1.0
+Grin3b,an8882470624,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_077_001,Contact righting,1.0
+Grin3b,an3288675871,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_013_001,Coat - hair distribution - abdomen,1.0
+Grin3b,an4380380408,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_021_001,Hindlimbs - shape,1.0
+Grin3b,an6296102479,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_005_001,Coat - color - back,1.0
+Grin3b,an1291367079,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_045_002,Hindlimb digit - number,1.0
+Grin3b,an4689735920,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_037_001,Unexpected behaviors,1.0
+Grin3b,an1637129613,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_011_001,Coat - hair distribution - back,1.0
+Grin3b,an9106789481,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_008_001,Coat - color pattern - back,1.0
+Grin3b,an6414212584,Grin3b<tm1b(KOMP)Wtsi>,IMPC_EYE_016_001,Lens,1.0
+Grin3b,an1766250090,Grin3b<tm1b(KOMP)Wtsi>,IMPC_EYE_006_001,Narrow eye opening,1.0
+Grin3b,an1910381390,Grin3b<tm1b(KOMP)Wtsi>,IMPC_EYE_024_001,Retinal Blood Vessels,1.0
+Grin3b,an5735368949,Grin3b<tm1b(KOMP)Wtsi>,IMPC_XRY_024_001,Femur,1.0
+Grin3b,an8646077003,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_080_001,Head bobbing,1.0
+Grin3b,an5800996851,Grin3b<tm1b(KOMP)Wtsi>,IMPC_XRY_006_001,Scapulae,1.0
+Grin3b,an5795998519,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_049_002,Hindlimb digit - shape,1.0
+Grin3b,an6524522505,,IMPC_XRY_025_001,Tibia,1.0
+Grin3b,an9916210892,Grin3b<tm1b(KOMP)Wtsi>,IMPC_XRY_031_001,Digit integrity,1.0
+Grin3b,an2275679214,,IMPC_EYE_027_001,Persistence of hyaloid vascular system,1.0
+Grin3b,an5417363679,Grin3b<tm1b(KOMP)Wtsi>,IMPC_XRY_020_001,Processes on vertebrae,1.0
+Grin3b,an5455553673,Grin3b<tm1b(KOMP)Wtsi>,IMPC_EYE_023_001,Optic Disc,1.0
+Grin3b,an3366868550,Grin3b<tm1b(KOMP)Wtsi>,IMPC_EYE_009_001,Corneal vascularization,1.0
+Grin3b,an5575907142,Grin3b<tm1b(KOMP)Wtsi>,IMPC_EYE_092_001,Retina (combined),1.0
+Grin3b,an4184905710,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_078_001,Vocalization,1.0
+Grin3b,an3840308027,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_027_001,Ears,1.0
+Grin3b,an5278564071,Grin3b<tm1b(KOMP)Wtsi>,IMPC_EYE_011_001,Pupil Position,1.0
+Grin3b,an3218251260,,IMPC_CSD_055_002,Hindlimb nail - shape,1.0
+Grin3b,an7260231637,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_025_001,Head size,1.0
+Grin3b,an2992493644,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_070_001,Lower teeth appearance,1.0
+Grin3b,an1941829270,Grin3b<tm1b(KOMP)Wtsi>,IMPC_EYE_017_001,Lens Opacity,1.0
+Grin3b,an4283238536,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_069_001,Upper teeth appearance,1.0
+Grin3b,an5377761093,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_023_001,Vibrissae - presence,1.0
+Grin3b,an7847568844,Grin3b<tm1b(KOMP)Wtsi>,IMPC_XRY_023_001,Ulna,1.0
+Grin3b,an5666943916,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_009_001,Coat - color pattern - head,1.0
+Grin3b,an5072175812,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_002_001,Tail - length,1.0
+Grin3b,an8055376203,Grin3b<tm1b(KOMP)Wtsi>,IMPC_EYE_012_001,Pupil Shape,1.0
+Grin3b,an7104045472,Grin3b<tm1b(KOMP)Wtsi>,IMPC_XRY_018_001,Shape of vertebrae,1.0
+Grin3b,an8291283822,Grin3b<tm1b(KOMP)Wtsi>,IMPC_XRY_027_001,Joints,1.0
+Grin3b,an3800050542,Grin3b<tm1b(KOMP)Wtsi>,IMPC_EYE_015_001,Iris Pigmentation,1.0
+Grin3b,an3766824825,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_007_001,Coat - color - abdomen,1.0
+Grin3b,an6126514140,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CSD_038_001,Trunk curl,1.0
+Grin3b,an4859240786,Grin3b<tm1b(KOMP)Wtsi>,IMPC_EYE_005_001,Eyelid closure,1.0
+Grin3b,an2672592650,Grin3b<tm1b(KOMP)Wtsi>,IMPC_EYE_002_001,Bulging eye,1.0
+Grin3b,an8728152622,Grin3b<tm1b(KOMP)Wtsi>,IMPC_EYE_004_001,Eyelid morphology,1.0
+Grin3b,an9249932869,Grin3b<tm1b(KOMP)Wtsi>,IMPC_XRY_019_001,Fusion of vertebrae,1.0
+Grin3b,an4307014513,Grin3b<tm1b(KOMP)Wtsi>,IMPC_EYE_013_001,Pupil Dilation,
+Junb,an1717350749,Junb<tm1b(EUCOMM)Hmgu>,IMPC_GEM_067_001,Left-right axis patterning,1.0
+Prkab2,an3359415598,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_HEM_035_001,Eosinophil differential count,0.0000011721221921
+Prkab2,an1699721695,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_OFD_018_001,Latency to center entry,0.0002601289153026
+Prkab2,an5403756226,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_HEM_032_001,Lymphocyte cell count,0.0004428751324214
+Prkab2,an2336644147,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_OFD_007_001,Whole arena resting time,0.001159617
+Prkab2,an6747947941,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_OFD_009_001,Whole arena average speed,0.001383466
+Prkab2,an2538077351,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_OFD_019_001,Number of center entries,0.00185467
+Prkab2,an5091953060,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_OFD_020_001,Distance travelled - total,0.002519316
+Prkab2,an6781983386,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_HEM_001_001,White blood cell count,0.003943027
+Prkab2,an1585992896,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_OFD_011_001,Periphery resting time,0.00445417
+Prkab2,an1232300690,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_HEM_038_001,Basophil differential count,0.006373541
+Prkab2,an5764366219,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_OFD_013_001,Periphery average speed,0.01061172
+Prkab2,an7773470253,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_DXA_009_001,Fat/Body weight,0.011498769
+Prkab2,an8104659525,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_OFD_014_001,Center distance travelled,0.012035935
+Prkab2,an5623294517,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_GRS_008_001,Forelimb grip strength measurement mean,0.013009036
+Prkab2,an1127136552,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_ABR_010_001,"24kHz-evoked ABR Threshold",0.026200873
+Prkab2,an6714416531,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_ABR_008_001,"18kHz-evoked ABR Threshold",0.03030303
+Prkab2,an9927495809,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_ABR_006_001,"12kHz-evoked ABR Threshold",0.030434783
+Prkab2,an8007280663,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_ACS_035_001,% Pre-pulse inhibition - PPI3,0.032764656
+Prkab2,an3901546158,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_OFD_050_001,Percentage center movement time,0.037473445
+Prkab2,an6896193523,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_GRS_010_001,Forelimb grip strength normalised against body weight,0.039123614
+Prkab2,an8146017864,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_ABR_012_001,"30kHz-evoked ABR Threshold",0.039473684
+Prkab2,an9018554492,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CBC_017_001,Triglycerides,0.046170993
+Prkab2,an6988728533,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_HEM_029_001,Neutrophil differential count,0.049434748
+Prkab2,an6030026576,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_HEM_007_001,Mean cell hemoglobin concentration,0.049578232
+Prkab2,an3378890016,,IMPC_OFD_010_001,Periphery distance travelled,0.050022985
+Prkab2,an8881475933,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_HEM_002_001,Red blood cell count,0.075204191
+Prkab2,an3579828467,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_028_001,Snout size,0.088315068
+Prkab2,an2842784787,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_032_001,Locomotor activity,0.095580686
+Prkab2,an2357411007,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_GRS_009_001,Forelimb and hindlimb grip strength measurement mean,0.106274271
+Prkab2,an2510405160,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_ACS_037_001,% Pre-pulse inhibition - Global,0.10712189
+Prkab2,an9329818160,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CBC_018_001,Glucose,0.110455149
+Prkab2,an4211323030,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CBC_006_001,Total protein,0.115312884
+Prkab2,an3683531384,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_ACS_006_001,Response amplitude - S,0.117505177
+Prkab2,an7631966715,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_HEM_040_001,Large Unstained Cell (LUC) differential count,0.162204444
+Prkab2,an5765188276,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CBC_011_001,Iron,0.22908999
+Prkab2,an1210294706,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_HEM_034_001,Monocyte cell count,0.278840505
+Prkab2,an5352078083,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_OFD_015_001,Center resting time,0.279144608
+Prkab2,an5387636518,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_EYE_008_001,Corneal opacity,0.300664572
+Prkab2,an2639863293,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_ACS_035_001,% Pre-pulse inhibition - PPI3,0.313279706
+Prkab2,an8716162240,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CBC_020_001,Fructosamine,0.359510141
+Prkab2,an3097886629,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_ACS_033_001,% Pre-pulse inhibition - PPI1,0.368013434
+Prkab2,an5859421814,Prkab2<tm1b(EUCOMM)Hmgu>,HRWL_OWT_002_001,Left kidney,0.373084581
+Prkab2,an9456718714,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_IPG_010_001,Fasted blood glucose concentration,0.379835937
+Prkab2,an4702067572,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_ACS_034_001,% Pre-pulse inhibition - PPI2,0.470629581
+Prkab2,an2304997043,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CBC_009_001,Calcium,0.52596798
+Prkab2,an4239418701,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_HEM_039_001,Large Unstained Cell (LUC) count,0.600119507
+Prkab2,an8475483405,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CBC_007_001,Albumin,0.622304229
+Prkab2,an8552626422,Prkab2<tm1b(EUCOMM)Hmgu>,HRWL_OWT_003_001,Right kidney,0.638057336
+Prkab2,an3364724880,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CBC_010_001,Phosphorus,0.684431979
+Prkab2,an2980068374,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_HEM_027_001,Red blood cell distribution width,0.728341407
+Prkab2,an9423115769,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_ACS_006_001,Response amplitude - S,0.772225515
+Prkab2,an8418402350,Prkab2<tm1b(EUCOMM)Hmgu>,HRWL_OWT_001_001,Spleen weight,0.776594624
+Prkab2,an4950841891,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_HEM_033_001,Monocyte differential count,0.801523075
+Prkab2,an1920104210,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_ACS_033_001,% Pre-pulse inhibition - PPI1,0.907643667
+Prkab2,an5365868433,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CBC_015_001,Total cholesterol,0.924216418
+Prkab2,an6442986695,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CBC_028_001,Creatine kinase,0.979800041
+Prkab2,an9998031282,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_009_001,Coat - color pattern - head,1.0
+Prkab2,an6181568052,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_PAT_019_002,Mammary gland,1.0
+Prkab2,an6203976115,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_EVO_001_001,Outcome,1.0
+Prkab2,an1661991651,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_039_001,Limb grasp,1.0
+Prkab2,an1866561567,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_EYE_016_001,Lens,1.0
+Prkab2,an1905424921,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_EYE_007_001,Cornea,1.0
+Prkab2,an1956077213,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_XRY_021_001,Humerus,1.0
+Prkab2,an2127589007,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_XRY_027_001,Joints,1.0
+Prkab2,an2154170147,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_PAT_021_002,Skin,1.0
+Prkab2,an2287557742,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_EYE_009_001,Corneal vascularization,1.0
+Prkab2,an7435037190,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_EYE_011_001,Pupil Position,1.0
+Prkab2,an2332364578,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_PAT_029_002,Uterus,1.0
+Prkab2,an8819752995,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_XRY_030_001,Brachydactyly,1.0
+Prkab2,an2345340966,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_EYE_006_001,Narrow eye opening,1.0
+Prkab2,an2610011051,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_EYE_018_001,Fusion between cornea and lens,1.0
+Prkab2,an2651279917,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_XRY_025_001,Tibia,1.0
+Prkab2,an3308038504,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_080_001,Head bobbing,1.0
+Prkab2,an3444333531,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_051_002,Hindlimb nail - number,1.0
+Prkab2,an3544993482,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_023_001,Vibrissae - presence,1.0
+Prkab2,an3770840005,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_025_001,Head size,1.0
+Prkab2,an6582462045,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_XRY_018_001,Shape of vertebrae,1.0
+Prkab2,an3836985431,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_027_001,Ears,1.0
+Prkab2,an3838974217,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_XRY_005_001,Teeth,1.0
+Prkab2,an3896509513,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_078_001,Vocalization,1.0
+Prkab2,an3928139630,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_029_001,Activity (body position),1.0
+Prkab2,an3959679446,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_XRY_031_001,Digit integrity,1.0
+Prkab2,an4099222499,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_037_001,Unexpected behaviors,1.0
+Prkab2,an4165846820,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_013_001,Coat - hair distribution - abdomen,1.0
+Prkab2,an4173898669,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_007_001,Coat - color - abdomen,1.0
+Prkab2,an4321465163,Prkab2<tm1b(EUCOMM)Hmgu>,,,1.0
+Prkab2,an4334260142,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_068_001,Teeth presence,1.0
+Prkab2,an4516029270,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_012_001,Coat - hair distribution - head,1.0
+Prkab2,an4642087172,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_EYE_019_001,Synechia,1.0
+Prkab2,an6919762260,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_079_001,Aggression,1.0
+Prkab2,an6920192856,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_049_002,Hindlimb digit - shape,1.0
+Prkab2,an4998160678,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_077_001,Contact righting,1.0
+Prkab2,an5077461188,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_PAT_024_002,Testes,1.0
+Prkab2,an5079966290,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_EYE_013_001,Pupil Dilation,1.0
+Prkab2,an5270719749,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_XRY_020_001,Processes on vertebrae,1.0
+Prkab2,an5513174232,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_EYE_017_001,Lens Opacity,1.0
+Prkab2,an5636078044,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_010_001,Coat - color pattern - abdomen,1.0
+Prkab2,an5992752164,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_EYE_003_001,Eye Hemorrhage or Blood Presence,1.0
+Prkab2,an9804246899,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_PAT_002_002,Eye with optic nerve,1.0
+Prkab2,an1251261527,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_008_001,Coat - color pattern - back,1.0
+Prkab2,an1297382516,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_004_001,Tail - morphology,1.0
+Prkab2,an6143635775,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_EYE_023_001,Optic Disc,1.0
+Prkab2,an1322276308,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_043_002,Hindpaw - shape,1.0
+Prkab2,an9938634771,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_FER_019_001,Gross Findings Female,1.0
+Prkab2,an1475209150,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_074_001,Mouth morphology,1.0
+Prkab2,an6909535450,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CSD_045_002,Hindlimb digit - number,
+Prkab2,an4848954856,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_EYE_015_001,Iris Pigmentation,
+Prkab2,an7466945509,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_VIA_001_001,Viability Outcome,
+Twf1,an8022768759,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_026_001_006,Skin condition,0.0000006977038777
+Twf1,an3139039683,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_026_001_004,Coat colouration,0.0000064314273022
+Twf1,an6720423549,Twf1<tm1a(EUCOMM)Wtsi>,MGP_025_001_015,Alkaline phosphatase,0.0005448374240806
+Twf1,an3337151331,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_006_001_022,Tibia,0.0006407205360085
+Twf1,an3271265534,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_008_001_002,Tremor,0.0007779386100795
+Twf1,an1808489368,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_003_001_002,Body mass after experiment,0.001996615
+Twf1,an8008624699,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_004_001_001,Body weight,0.00325064
+Twf1,an3423153683,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_025_001_011,Iron,0.007952264
+Twf1,an1144091486,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_025_001_024,LDL-cholesterol,0.01678878
+Twf1,an4078792745,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_016_001_001,White blood cell-count,0.018245415
+Twf1,an1565359810,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_025_001_002,Urea,0.030654222
+Twf1,an3709116195,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_013_001_018,Body weight,0.062979575
+Twf1,an6522845784,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_006_001_008,Joints,0.101095664
+Twf1,an9913542803,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_025_001_018,Triglyceride,0.117910872
+Twf1,an8791369676,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_025_001_023,HDL-cholesterol,0.140345763
+Twf1,an9837020080,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_014_001_007,Cornea opacity,0.146185142
+Twf1,an2803842879,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_006_001_030,Shape of vertebrae,0.163331552
+Twf1,an4205854843,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_005_001_003,Lean mass,0.176940497
+Twf1,an4015421351,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_020_001_002,Heart weight,0.204505849
+Twf1,an8190612816,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_014_001_009,Lens,0.215550786
+Twf1,an1961749875,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_014_001_006,Cornea,0.239255022
+Twf1,an3802106176,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_008_001_014,Touch Escape,0.250091785
+Twf1,an9657410966,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_013_001_004,Left Retina Pigmentation,0.269945701
+Twf1,an8333968666,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_025_001_010,Phosphorus,0.270124826
+Twf1,an8425048582,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_013_001_003,Left retina,0.271373673
+Twf1,an3187891182,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_013_001_007,Right retina,0.275970399
+Twf1,an9338165772,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_025_001_030,Magnesium,0.302088791
+Twf1,an1028388903,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_025_001_005,Potassium,0.304416252
+Twf1,an2965412431,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_014_001_011,Iris/pupil,0.320568928
+Twf1,an8212270884,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_005_001_005,Bone Mineral Content,0.322269323
+Twf1,an8596540948,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_016_001_008,Platelets-count,0.336284991
+Twf1,an7240086976,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_025_001_007,Total protein,0.393820727
+Twf1,an6990763572,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_025_001_006,Chloride,0.432474425
+Twf1,an9811037406,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_025_001_020,Creatine kinase,0.478797431
+Twf1,an2031254295,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_025_001_022,Total bilirubin,0.48705794
+Twf1,an1256614502,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_025_001_003,Creatinine,0.493260066
+Twf1,an4766611956,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_025_001_028,Fructosamine,0.54011056
+Twf1,an1909004056,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_026_001_014,Whiskers,0.628171177
+Twf1,an7842791417,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_008_001_009,Gait,0.628171177
+Twf1,an7053681775,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_012_001_001,Time of first response,0.65962793
+Twf1,an3468086646,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_025_001_013,Aspartate aminotransferase,0.685664495
+Twf1,an5308472787,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_005_001_006,Body length,0.719046091
+Twf1,an7245310716,Twf1<tm1a(EUCOMM)Wtsi>,,,0.728903571
+Twf1,an5046751505,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_008_001_004,Urination,0.752356248
+Twf1,an6974761140,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_025_001_004,Sodium,0.773019084
+Twf1,an2071559243,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_008_001_003,Defecation,0.798171336
+Twf1,an7390165884,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_016_001_002,Red Blood Cell-count,0.814490379
+Twf1,an3908661035,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_008_001_008,Locomotor activity,0.865600195
+Twf1,an4753904650,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_006_001_013,Radius,1.0
+Twf1,an5231119055,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_013_001_013,Left eye blood vessels pattern,1.0
+Twf1,an4640340885,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_026_001_012,Incisor,1.0
+Twf1,an4379290400,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_014_001_014,Iris/pupil light response,1.0
+Twf1,an9012016918,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_006_001_010,Maxilla,1.0
+Twf1,an5065179924,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_014_001_008,Cornea vascularisation,1.0
+Twf1,an7312121815,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_008_001_017,Limb grasping,1.0
+Twf1,an7394094110,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_008_001_020,Contact righting reflex,1.0
+Twf1,an5341054851,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_006_001_021,Teeth,1.0
+Twf1,an1421504277,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_013_001_016,Right eye blood vessels pattern,1.0
+Twf1,an7018542235,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_006_001_007,Shape of humerus,1.0
+Twf1,an3220962903,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_026_001_031,Tail length,1.0
+Twf1,an8660056731,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_008_001_013,Startle response,1.0
+Twf1,an6687512844,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_026_001_018,Eye size,1.0
+Twf1,an2974972480,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_013_001_014,Right eye blood vessels,1.0
+Twf1,an7633334537,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_008_001_019,Corneal Reflex,1.0
+Twf1,an6985820143,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_008_001_001,Body position,1.0
+Twf1,an3575786435,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_008_001_011,Pelvic elevation,1.0
+Twf1,an4990119522,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_026_001_027,Hindlimb nails,1.0
+Twf1,an3449637003,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_008_001_018,Pinna reflex,1.0
+Twf1,an2632921138,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_014_001_012,Iris/Pupil position,1.0
+Twf1,an7719828379,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_020_001_004,Visual abnormality,1.0
+Twf1,an2580404826,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_006_001_019,Skull shape,1.0
+Twf1,an6841683848,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_013_001_012,Left eye blood vessels structure,1.0
+Twf1,an7119407617,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_026_001_025,Hind paw size,1.0
+Twf1,an2571351044,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_026_001_030,Genitalia size,1.0
+Twf1,an1976945156,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_026_001_009,Head morphology,1.0
+Twf1,an3391601342,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_006_001_029,Processes on vertebrae,1.0
+Twf1,an1930469822,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_026_001_011,Snout morphology,1.0
+Twf1,an1990109427,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_026_001_026,Hindlimb foot pads,1.0
+Twf1,an5537356334,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_008_001_022,Vocalization,1.0
+Twf1,an1032833148,Twf1<tm1a(EUCOMM)Wtsi>,,,1.0
+Twf1,an7958084431,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_008_001_015,Positional passivity,1.0
+Twf1,an6574608516,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_006_001_012,Pelvis,1.0
+Twf1,an5381189587,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_026_001_003,Coat intact,

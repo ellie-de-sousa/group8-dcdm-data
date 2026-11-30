@@ -1,0 +1,60 @@
+"mouse_symbol","analysis_id","allele_symbol","parameterId","parameter_name","p_value"
+Gjc1,an8217239578,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EVM_001_001,Outcome,0.0
+Gjc1,an6743470173,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_006_001,Pericardium Morphology,0.0
+Gjc1,an9470208212,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_EVM_001_001,Outcome,0.0
+Gjc1,an9245770914,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_GEL_006_001,Pericardium Morphology,0.0
+Gjc1,an2302504358,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_IPG_010_001,Fasted blood glucose concentration,0.011354413
+Gjc1,an4003930045,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_IPG_010_001,Fasted blood glucose concentration,0.011354413
+Gjc1,an9561241360,Gjc1<tm1.1(KOMP)Vlcg>,UCD_OWT_029_001,Body length,0.018160212
+Gjc1,an8299609924,Gjc1<tm1.1(KOMP)Vlcg>,UCD_OWT_029_001,Body length,0.018160212
+Gjc1,an1214824583,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_ABR_006_001,"12kHz-evoked ABR Threshold",0.027027027
+Gjc1,an5623752923,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_ABR_006_001,"12kHz-evoked ABR Threshold",0.027027027
+Gjc1,an9416483958,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_ABR_008_001,"18kHz-evoked ABR Threshold",0.032085561
+Gjc1,an1123958859,Gjc1<tm1.1(KOMP)Vlcg>,IMPC_ABR_008_001,"18kHz-evoked ABR Threshold",0.032085561
+Grin3b,an6103248520,,IMPC_CSD_033_001,Gait,0.00000000129972
+Grin3b,an4273006128,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CBC_002_001,Potassium,0.000053890389899
+Grin3b,an7706370388,Grin3b<tm1b(KOMP)Wtsi>,IMPC_XRY_033_001,Tibia length,0.000894360182801
+Grin3b,an7268001296,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CBC_014_001,Alkaline phosphatase,0.001397553
+Grin3b,an7262985192,Grin3b<tm1b(KOMP)Wtsi>,IMPC_HEM_034_001,Monocyte cell count,0.002073459
+Grin3b,an2729250330,Grin3b<tm1b(KOMP)Wtsi>,IMPC_HEM_039_001,Large Unstained Cell (LUC) count,0.002183231
+Grin3b,an2332098966,Grin3b<tm1b(KOMP)Wtsi>,IMPC_HEM_005_001,Mean cell volume,0.002524757
+Grin3b,an6865650046,Grin3b<tm1b(KOMP)Wtsi>,IMPC_CBC_028_001,Creatine kinase,0.002801659
+Grin3b,an8788397108,Grin3b<tm1b(KOMP)Wtsi>,IMPC_HEM_033_001,Monocyte differential count,0.005631323
+Grin3b,an1997077251,Grin3b<tm1b(KOMP)Wtsi>,IMPC_ECG_006_001,PR,0.018265014
+Grin3b,an4719873094,Grin3b<tm1b(KOMP)Wtsi>,IMPC_ABR_012_001,"30kHz-evoked ABR Threshold",0.041916168
+Grin3b,an8067439518,Grin3b<tm1b(KOMP)Wtsi>,IMPC_ABR_010_001,"24kHz-evoked ABR Threshold",0.046511628
+Prkab2,an3359415598,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_HEM_035_001,Eosinophil differential count,0.0000011721221921
+Prkab2,an1699721695,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_OFD_018_001,Latency to center entry,0.0002601289153026
+Prkab2,an5403756226,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_HEM_032_001,Lymphocyte cell count,0.0004428751324214
+Prkab2,an2336644147,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_OFD_007_001,Whole arena resting time,0.001159617
+Prkab2,an6747947941,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_OFD_009_001,Whole arena average speed,0.001383466
+Prkab2,an2538077351,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_OFD_019_001,Number of center entries,0.00185467
+Prkab2,an5091953060,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_OFD_020_001,Distance travelled - total,0.002519316
+Prkab2,an6781983386,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_HEM_001_001,White blood cell count,0.003943027
+Prkab2,an1585992896,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_OFD_011_001,Periphery resting time,0.00445417
+Prkab2,an1232300690,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_HEM_038_001,Basophil differential count,0.006373541
+Prkab2,an5764366219,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_OFD_013_001,Periphery average speed,0.01061172
+Prkab2,an7773470253,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_DXA_009_001,Fat/Body weight,0.011498769
+Prkab2,an8104659525,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_OFD_014_001,Center distance travelled,0.012035935
+Prkab2,an5623294517,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_GRS_008_001,Forelimb grip strength measurement mean,0.013009036
+Prkab2,an1127136552,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_ABR_010_001,"24kHz-evoked ABR Threshold",0.026200873
+Prkab2,an6714416531,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_ABR_008_001,"18kHz-evoked ABR Threshold",0.03030303
+Prkab2,an9927495809,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_ABR_006_001,"12kHz-evoked ABR Threshold",0.030434783
+Prkab2,an8007280663,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_ACS_035_001,% Pre-pulse inhibition - PPI3,0.032764656
+Prkab2,an3901546158,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_OFD_050_001,Percentage center movement time,0.037473445
+Prkab2,an6896193523,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_GRS_010_001,Forelimb grip strength normalised against body weight,0.039123614
+Prkab2,an8146017864,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_ABR_012_001,"30kHz-evoked ABR Threshold",0.039473684
+Prkab2,an9018554492,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_CBC_017_001,Triglycerides,0.046170993
+Prkab2,an6988728533,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_HEM_029_001,Neutrophil differential count,0.049434748
+Prkab2,an6030026576,Prkab2<tm1b(EUCOMM)Hmgu>,IMPC_HEM_007_001,Mean cell hemoglobin concentration,0.049578232
+Twf1,an8022768759,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_026_001_006,Skin condition,0.0000006977038777
+Twf1,an3139039683,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_026_001_004,Coat colouration,0.0000064314273022
+Twf1,an6720423549,Twf1<tm1a(EUCOMM)Wtsi>,MGP_025_001_015,Alkaline phosphatase,0.0005448374240806
+Twf1,an3337151331,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_006_001_022,Tibia,0.0006407205360085
+Twf1,an3271265534,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_008_001_002,Tremor,0.0007779386100795
+Twf1,an1808489368,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_003_001_002,Body mass after experiment,0.001996615
+Twf1,an8008624699,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_004_001_001,Body weight,0.00325064
+Twf1,an3423153683,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_025_001_011,Iron,0.007952264
+Twf1,an1144091486,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_025_001_024,LDL-cholesterol,0.01678878
+Twf1,an4078792745,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_016_001_001,White blood cell-count,0.018245415
+Twf1,an1565359810,Twf1<tm1a(EUCOMM)Wtsi>,M-G-P_025_001_002,Urea,0.030654222

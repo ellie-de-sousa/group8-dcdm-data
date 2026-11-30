@@ -1,0 +1,402 @@
+"mouse_symbol","parameterId","parameter_name","group_name"
+Gjc1,IMPC_ABR_002_001,Click-evoked ABR threshold,
+Gjc1,IMPC_ABR_006_001,"12kHz-evoked ABR Threshold",
+Gjc1,IMPC_ABR_008_001,"18kHz-evoked ABR Threshold",
+Gjc1,IMPC_ABR_010_001,"24kHz-evoked ABR Threshold",
+Gjc1,IMPC_CBC_004_001,Urea (Blood Urea Nitrogen - BUN),
+Gjc1,IMPC_CBC_005_001,Creatinine,
+Gjc1,IMPC_CBC_007_001,Albumin,
+Gjc1,IMPC_CBC_008_001,Total bilirubin,
+Gjc1,IMPC_CBC_012_001,Aspartate aminotransferase,
+Gjc1,IMPC_CSD_002_001,Tail - length,
+Gjc1,IMPC_CSD_004_001,Tail - morphology,
+Gjc1,IMPC_CSD_005_001,Coat - color - back,
+Gjc1,IMPC_CSD_006_001,Coat - color - head,
+Gjc1,IMPC_CSD_008_001,Coat - color pattern - back,
+Gjc1,IMPC_CSD_009_001,Coat - color pattern - head,
+Gjc1,IMPC_CSD_011_001,Coat - hair distribution - back,
+Gjc1,IMPC_CSD_012_001,Coat - hair distribution - head,
+Gjc1,IMPC_CSD_028_001,Snout size,
+Gjc1,IMPC_CSD_036_001,Startle response,
+Gjc1,IMPC_CSD_044_002,Forelimb digit - number,
+Gjc1,IMPC_CSD_046_001,Forelimb digit - size,
+Gjc1,IMPC_CSD_048_002,Forelimb digit - shape,
+Gjc1,IMPC_CSD_051_002,Hindlimb nail - number,
+Gjc1,IMPC_CSD_052_002,Forelimb nail - length,
+Gjc1,IMPC_CSD_054_002,Forelimb nail - shape,
+Gjc1,IMPC_CSD_070_001,Lower teeth appearance,
+Gjc1,IMPC_CSD_078_001,Vocalization,
+Gjc1,IMPC_DXA_003_001,Lean mass,
+Gjc1,IMPC_DXA_006_001,Body length,
+Gjc1,IMPC_EVM_001_001,Outcome,
+Gjc1,IMPC_GEL_006_001,Pericardium Morphology,
+Gjc1,IMPC_GEL_019_001,Chorioallantoic fusion,
+Gjc1,IMPC_GEL_027_001,Neural tube closure,
+Gjc1,IMPC_GEL_032_001,Embryo Size,
+Gjc1,IMPC_GEL_036_002,Pallor,
+Gjc1,IMPC_GEL_056_001,Edema,
+Gjc1,IMPC_GEL_063_001,Delayed embryonic development,
+Gjc1,IMPC_GEM_019_001,Embryo Size,
+Gjc1,IMPC_GEM_025_002,Pallor,
+Gjc1,IMPC_GEM_026_002,Blebs,
+Gjc1,IMPC_GEM_027_001,Limb Bud Morphology,
+Gjc1,IMPC_GEM_032_001,Liver Size,
+Gjc1,IMPC_GEM_036_001,Neural Tube Closure,
+Gjc1,IMPC_GEM_062_001,Craniofacial morphology,
+Gjc1,IMPC_GPL_001_001,Placenta Development,
+Gjc1,IMPC_GPL_003_001,Placenta Vasculature,
+Gjc1,IMPC_GPL_004_001,Placenta Size,
+Gjc1,IMPC_GRS_008_001,Forelimb grip strength measurement mean,
+Gjc1,IMPC_GRS_011_001,Forelimb and hindlimb grip strength normalised against body weight,
+Gjc1,IMPC_HEM_002_001,Red blood cell count,
+Gjc1,IMPC_HEM_004_001,Hematocrit,
+Gjc1,IMPC_HEM_006_001,Mean corpuscular hemoglobin,
+Gjc1,IMPC_HEM_007_001,Mean cell hemoglobin concentration,
+Gjc1,IMPC_HEM_027_001,Red blood cell distribution width,
+Gjc1,IMPC_HEM_038_001,Basophil differential count,
+Gjc1,IMPC_VIA_066_001,Heterozygous animals viability,
+Gjc1,UCD_OWT_004_001,Left kidney,
+Gjc1,UCD_OWT_029_001,Body length,
+Gjc1,IMPC_OFD_012_001,Periphery permanence time,behaviour
+Gjc1,IMPC_OFD_013_001,Periphery average speed,behaviour
+Gjc1,IMPC_OFD_017_001,Center average speed,behaviour
+Gjc1,IMPC_DXA_004_001,Bone Mineral Density (excluding skull),bone
+Gjc1,IMPC_XRY_001_001,Skull shape,bone
+Gjc1,IMPC_XRY_003_001,Maxilla/Pre-maxilla,bone
+Gjc1,IMPC_XRY_012_001,Pelvis,bone
+Gjc1,IMPC_GEL_028_001,Forebrain,brain
+Gjc1,IMPC_GEL_029_001,Midbrain,brain
+Gjc1,IMPC_GEL_030_001,Hindbrain,brain
+Gjc1,IMPC_GEM_068_001,Forebrain morphology,brain
+Gjc1,IMPC_ECG_007_001,QRS,cardiovascular
+Gjc1,IMPC_HWT_008_001,Heart weight,cardiovascular
+Gjc1,IMPC_EYE_003_001,Eye Hemorrhage or Blood Presence,images
+Gjc1,IMPC_EYE_008_001,Corneal opacity,images
+Gjc1,IMPC_EYE_010_001,Iris/Pupil,images
+Gjc1,IMPC_EYE_011_001,Pupil Position,images
+Gjc1,IMPC_EYE_012_001,Pupil Shape,images
+Gjc1,IMPC_EYE_015_001,Iris Pigmentation,images
+Gjc1,IMPC_EYE_027_001,Persistence of hyaloid vascular system,images
+Gjc1,IMPC_EYE_083_001,Vitreous,images
+Gjc1,IMPC_EYE_092_002,Retina (combined),images
+Gjc1,IMPC_XRY_001_001,Skull shape,images
+Gjc1,IMPC_XRY_003_001,Maxilla/Pre-maxilla,images
+Gjc1,IMPC_XRY_012_001,Pelvis,images
+Gjc1,IMPC_HEM_029_001,Neutrophil differential count,immune
+Gjc1,IMPC_HEM_030_001,Neutrophil cell count,immune
+Gjc1,IMPC_HEM_035_001,Eosinophil differential count,immune
+Gjc1,IMPC_HEM_036_001,Eosinophil cell count,immune
+Gjc1,IMPC_CBC_018_001,Glucose,metabolism
+Gjc1,IMPC_CBC_058_001,Cholesterol ratio,metabolism
+Gjc1,IMPC_INS_001_001,Insulin,metabolism
+Gjc1,IMPC_IPG_010_001,Fasted blood glucose concentration,metabolism
+Gjc1,IMPC_IPG_011_001,Initial response to glucose challenge,metabolism
+Gjc1,IMPC_HWT_008_001,Heart weight,weight
+Gjc1,UCD_OWT_011_001,Left lung weight,weight
+Gjc1,UCD_OWT_012_001,Right lung weight,weight
+Gjc1,UCD_OWT_020_001,Right testis weight,weight
+Grin3b,IMPC_ABR_010_001,"24kHz-evoked ABR Threshold",
+Grin3b,IMPC_ABR_012_001,"30kHz-evoked ABR Threshold",
+Grin3b,IMPC_CBC_002_001,Potassium,
+Grin3b,IMPC_CBC_004_001,Urea (Blood Urea Nitrogen - BUN),
+Grin3b,IMPC_CBC_006_001,Total protein,
+Grin3b,IMPC_CBC_009_001,Calcium,
+Grin3b,IMPC_CBC_012_001,Aspartate aminotransferase,
+Grin3b,IMPC_CBC_014_001,Alkaline phosphatase,
+Grin3b,IMPC_CBC_023_001,Alpha-amylase,
+Grin3b,IMPC_CBC_028_001,Creatine kinase,
+Grin3b,IMPC_CSD_002_001,Tail - length,
+Grin3b,IMPC_CSD_005_001,Coat - color - back,
+Grin3b,IMPC_CSD_007_001,Coat - color - abdomen,
+Grin3b,IMPC_CSD_008_001,Coat - color pattern - back,
+Grin3b,IMPC_CSD_009_001,Coat - color pattern - head,
+Grin3b,IMPC_CSD_011_001,Coat - hair distribution - back,
+Grin3b,IMPC_CSD_013_001,Coat - hair distribution - abdomen,
+Grin3b,IMPC_CSD_021_001,Hindlimbs - shape,
+Grin3b,IMPC_CSD_023_001,Vibrissae - presence,
+Grin3b,IMPC_CSD_025_001,Head size,
+Grin3b,IMPC_CSD_027_001,Ears,
+Grin3b,IMPC_CSD_032_001,Locomotor activity,
+Grin3b,IMPC_CSD_033_001,Gait,
+Grin3b,IMPC_CSD_037_001,Unexpected behaviors,
+Grin3b,IMPC_CSD_038_001,Trunk curl,
+Grin3b,IMPC_CSD_039_001,Limb grasp,
+Grin3b,IMPC_CSD_045_002,Hindlimb digit - number,
+Grin3b,IMPC_CSD_049_002,Hindlimb digit - shape,
+Grin3b,IMPC_CSD_055_002,Hindlimb nail - shape,
+Grin3b,IMPC_CSD_069_001,Upper teeth appearance,
+Grin3b,IMPC_CSD_070_001,Lower teeth appearance,
+Grin3b,IMPC_CSD_077_001,Contact righting,
+Grin3b,IMPC_CSD_078_001,Vocalization,
+Grin3b,IMPC_CSD_080_001,Head bobbing,
+Grin3b,IMPC_DXA_002_001,Fat mass,
+Grin3b,IMPC_DXA_003_001,Lean mass,
+Grin3b,IMPC_GRS_008_001,Forelimb grip strength measurement mean,
+Grin3b,IMPC_GRS_009_001,Forelimb and hindlimb grip strength measurement mean,
+Grin3b,IMPC_HEM_005_001,Mean cell volume,
+Grin3b,IMPC_HEM_006_001,Mean corpuscular hemoglobin,
+Grin3b,IMPC_HEM_007_001,Mean cell hemoglobin concentration,
+Grin3b,IMPC_HEM_008_001,Platelet count,
+Grin3b,IMPC_HEM_019_001,Mean platelet volume,
+Grin3b,IMPC_HEM_037_001,Basophil cell count,
+Grin3b,IMPC_HEM_039_001,Large Unstained Cell (LUC) count,
+Grin3b,IMPC_ACS_006_001,Response amplitude - S,behaviour
+Grin3b,IMPC_ACS_034_001,% Pre-pulse inhibition - PPI2,behaviour
+Grin3b,IMPC_ACS_035_001,% Pre-pulse inhibition - PPI3,behaviour
+Grin3b,IMPC_DXA_004_001,Bone Mineral Density (excluding skull),bone
+Grin3b,IMPC_DXA_005_001,Bone Mineral Content (excluding skull),bone
+Grin3b,IMPC_XRY_006_001,Scapulae,bone
+Grin3b,IMPC_XRY_018_001,Shape of vertebrae,bone
+Grin3b,IMPC_XRY_019_001,Fusion of vertebrae,bone
+Grin3b,IMPC_XRY_020_001,Processes on vertebrae,bone
+Grin3b,IMPC_XRY_023_001,Ulna,bone
+Grin3b,IMPC_XRY_024_001,Femur,bone
+Grin3b,IMPC_XRY_025_001,Tibia,bone
+Grin3b,IMPC_XRY_027_001,Joints,bone
+Grin3b,IMPC_XRY_029_001,Syndactylism,bone
+Grin3b,IMPC_XRY_031_001,Digit integrity,bone
+Grin3b,IMPC_XRY_033_001,Tibia length,bone
+Grin3b,IMPC_ECG_002_001,HR,cardiovascular
+Grin3b,IMPC_ECG_006_001,PR,cardiovascular
+Grin3b,IMPC_ECG_028_001,QT,cardiovascular
+Grin3b,IMPC_HWT_008_001,Heart weight,cardiovascular
+Grin3b,IMPC_EYE_002_001,Bulging eye,images
+Grin3b,IMPC_EYE_004_001,Eyelid morphology,images
+Grin3b,IMPC_EYE_005_001,Eyelid closure,images
+Grin3b,IMPC_EYE_006_001,Narrow eye opening,images
+Grin3b,IMPC_EYE_009_001,Corneal vascularization,images
+Grin3b,IMPC_EYE_011_001,Pupil Position,images
+Grin3b,IMPC_EYE_012_001,Pupil Shape,images
+Grin3b,IMPC_EYE_013_001,Pupil Dilation,images
+Grin3b,IMPC_EYE_015_001,Iris Pigmentation,images
+Grin3b,IMPC_EYE_016_001,Lens,images
+Grin3b,IMPC_EYE_017_001,Lens Opacity,images
+Grin3b,IMPC_EYE_023_001,Optic Disc,images
+Grin3b,IMPC_EYE_024_001,Retinal Blood Vessels,images
+Grin3b,IMPC_EYE_027_001,Persistence of hyaloid vascular system,images
+Grin3b,IMPC_EYE_092_001,Retina (combined),images
+Grin3b,IMPC_XRY_006_001,Scapulae,images
+Grin3b,IMPC_XRY_018_001,Shape of vertebrae,images
+Grin3b,IMPC_XRY_019_001,Fusion of vertebrae,images
+Grin3b,IMPC_XRY_020_001,Processes on vertebrae,images
+Grin3b,IMPC_XRY_023_001,Ulna,images
+Grin3b,IMPC_XRY_024_001,Femur,images
+Grin3b,IMPC_XRY_025_001,Tibia,images
+Grin3b,IMPC_XRY_027_001,Joints,images
+Grin3b,IMPC_XRY_029_001,Syndactylism,images
+Grin3b,IMPC_XRY_031_001,Digit integrity,images
+Grin3b,IMPC_XRY_033_001,Tibia length,images
+Grin3b,IMPC_HEM_029_001,Neutrophil differential count,immune
+Grin3b,IMPC_HEM_032_001,Lymphocyte cell count,immune
+Grin3b,IMPC_HEM_033_001,Monocyte differential count,immune
+Grin3b,IMPC_HEM_034_001,Monocyte cell count,immune
+Grin3b,IMPC_HEM_035_001,Eosinophil differential count,immune
+Grin3b,IMPC_HEM_036_001,Eosinophil cell count,immune
+Grin3b,IMPC_DXA_007_001,BMC/Body weight,weight
+Grin3b,IMPC_DXA_009_001,Fat/Body weight,weight
+Grin3b,IMPC_HWT_008_001,Heart weight,weight
+Junb,IMPC_GEM_067_001,Left-right axis patterning,
+Prkab2,HRWL_OWT_002_001,Left kidney,
+Prkab2,HRWL_OWT_003_001,Right kidney,
+Prkab2,IMPC_ABR_006_001,"12kHz-evoked ABR Threshold",
+Prkab2,IMPC_ABR_008_001,"18kHz-evoked ABR Threshold",
+Prkab2,IMPC_ABR_010_001,"24kHz-evoked ABR Threshold",
+Prkab2,IMPC_ABR_012_001,"30kHz-evoked ABR Threshold",
+Prkab2,IMPC_CBC_006_001,Total protein,
+Prkab2,IMPC_CBC_007_001,Albumin,
+Prkab2,IMPC_CBC_009_001,Calcium,
+Prkab2,IMPC_CBC_010_001,Phosphorus,
+Prkab2,IMPC_CBC_011_001,Iron,
+Prkab2,IMPC_CBC_020_001,Fructosamine,
+Prkab2,IMPC_CBC_028_001,Creatine kinase,
+Prkab2,IMPC_CSD_004_001,Tail - morphology,
+Prkab2,IMPC_CSD_007_001,Coat - color - abdomen,
+Prkab2,IMPC_CSD_008_001,Coat - color pattern - back,
+Prkab2,IMPC_CSD_009_001,Coat - color pattern - head,
+Prkab2,IMPC_CSD_010_001,Coat - color pattern - abdomen,
+Prkab2,IMPC_CSD_012_001,Coat - hair distribution - head,
+Prkab2,IMPC_CSD_013_001,Coat - hair distribution - abdomen,
+Prkab2,IMPC_CSD_023_001,Vibrissae - presence,
+Prkab2,IMPC_CSD_025_001,Head size,
+Prkab2,IMPC_CSD_027_001,Ears,
+Prkab2,IMPC_CSD_028_001,Snout size,
+Prkab2,IMPC_CSD_029_001,Activity (body position),
+Prkab2,IMPC_CSD_032_001,Locomotor activity,
+Prkab2,IMPC_CSD_037_001,Unexpected behaviors,
+Prkab2,IMPC_CSD_039_001,Limb grasp,
+Prkab2,IMPC_CSD_043_002,Hindpaw - shape,
+Prkab2,IMPC_CSD_045_002,Hindlimb digit - number,
+Prkab2,IMPC_CSD_049_002,Hindlimb digit - shape,
+Prkab2,IMPC_CSD_051_002,Hindlimb nail - number,
+Prkab2,IMPC_CSD_068_001,Teeth presence,
+Prkab2,IMPC_CSD_074_001,Mouth morphology,
+Prkab2,IMPC_CSD_077_001,Contact righting,
+Prkab2,IMPC_CSD_078_001,Vocalization,
+Prkab2,IMPC_CSD_079_001,Aggression,
+Prkab2,IMPC_CSD_080_001,Head bobbing,
+Prkab2,IMPC_EVO_001_001,Outcome,
+Prkab2,IMPC_FER_019_001,Gross Findings Female,
+Prkab2,IMPC_GRS_008_001,Forelimb grip strength measurement mean,
+Prkab2,IMPC_GRS_009_001,Forelimb and hindlimb grip strength measurement mean,
+Prkab2,IMPC_GRS_010_001,Forelimb grip strength normalised against body weight,
+Prkab2,IMPC_HEM_001_001,White blood cell count,
+Prkab2,IMPC_HEM_002_001,Red blood cell count,
+Prkab2,IMPC_HEM_007_001,Mean cell hemoglobin concentration,
+Prkab2,IMPC_HEM_027_001,Red blood cell distribution width,
+Prkab2,IMPC_HEM_038_001,Basophil differential count,
+Prkab2,IMPC_HEM_039_001,Large Unstained Cell (LUC) count,
+Prkab2,IMPC_HEM_040_001,Large Unstained Cell (LUC) differential count,
+Prkab2,IMPC_PAT_002_002,Eye with optic nerve,
+Prkab2,IMPC_PAT_019_002,Mammary gland,
+Prkab2,IMPC_PAT_021_002,Skin,
+Prkab2,IMPC_PAT_024_002,Testes,
+Prkab2,IMPC_PAT_029_002,Uterus,
+Prkab2,IMPC_VIA_001_001,Viability Outcome,
+Prkab2,IMPC_ACS_006_001,Response amplitude - S,behaviour
+Prkab2,IMPC_ACS_033_001,% Pre-pulse inhibition - PPI1,behaviour
+Prkab2,IMPC_ACS_034_001,% Pre-pulse inhibition - PPI2,behaviour
+Prkab2,IMPC_ACS_035_001,% Pre-pulse inhibition - PPI3,behaviour
+Prkab2,IMPC_ACS_037_001,% Pre-pulse inhibition - Global,behaviour
+Prkab2,IMPC_OFD_007_001,Whole arena resting time,behaviour
+Prkab2,IMPC_OFD_009_001,Whole arena average speed,behaviour
+Prkab2,IMPC_OFD_010_001,Periphery distance travelled,behaviour
+Prkab2,IMPC_OFD_011_001,Periphery resting time,behaviour
+Prkab2,IMPC_OFD_013_001,Periphery average speed,behaviour
+Prkab2,IMPC_OFD_014_001,Center distance travelled,behaviour
+Prkab2,IMPC_OFD_015_001,Center resting time,behaviour
+Prkab2,IMPC_OFD_018_001,Latency to center entry,behaviour
+Prkab2,IMPC_OFD_019_001,Number of center entries,behaviour
+Prkab2,IMPC_OFD_020_001,Distance travelled - total,behaviour
+Prkab2,IMPC_OFD_050_001,Percentage center movement time,behaviour
+Prkab2,IMPC_XRY_005_001,Teeth,bone
+Prkab2,IMPC_XRY_018_001,Shape of vertebrae,bone
+Prkab2,IMPC_XRY_020_001,Processes on vertebrae,bone
+Prkab2,IMPC_XRY_021_001,Humerus,bone
+Prkab2,IMPC_XRY_025_001,Tibia,bone
+Prkab2,IMPC_XRY_027_001,Joints,bone
+Prkab2,IMPC_XRY_030_001,Brachydactyly,bone
+Prkab2,IMPC_XRY_031_001,Digit integrity,bone
+Prkab2,IMPC_EYE_003_001,Eye Hemorrhage or Blood Presence,images
+Prkab2,IMPC_EYE_006_001,Narrow eye opening,images
+Prkab2,IMPC_EYE_007_001,Cornea,images
+Prkab2,IMPC_EYE_008_001,Corneal opacity,images
+Prkab2,IMPC_EYE_009_001,Corneal vascularization,images
+Prkab2,IMPC_EYE_011_001,Pupil Position,images
+Prkab2,IMPC_EYE_013_001,Pupil Dilation,images
+Prkab2,IMPC_EYE_015_001,Iris Pigmentation,images
+Prkab2,IMPC_EYE_016_001,Lens,images
+Prkab2,IMPC_EYE_017_001,Lens Opacity,images
+Prkab2,IMPC_EYE_018_001,Fusion between cornea and lens,images
+Prkab2,IMPC_EYE_019_001,Synechia,images
+Prkab2,IMPC_EYE_023_001,Optic Disc,images
+Prkab2,IMPC_XRY_005_001,Teeth,images
+Prkab2,IMPC_XRY_018_001,Shape of vertebrae,images
+Prkab2,IMPC_XRY_020_001,Processes on vertebrae,images
+Prkab2,IMPC_XRY_021_001,Humerus,images
+Prkab2,IMPC_XRY_025_001,Tibia,images
+Prkab2,IMPC_XRY_027_001,Joints,images
+Prkab2,IMPC_XRY_030_001,Brachydactyly,images
+Prkab2,IMPC_XRY_031_001,Digit integrity,images
+Prkab2,IMPC_HEM_029_001,Neutrophil differential count,immune
+Prkab2,IMPC_HEM_032_001,Lymphocyte cell count,immune
+Prkab2,IMPC_HEM_033_001,Monocyte differential count,immune
+Prkab2,IMPC_HEM_034_001,Monocyte cell count,immune
+Prkab2,IMPC_HEM_035_001,Eosinophil differential count,immune
+Prkab2,IMPC_CBC_015_001,Total cholesterol,metabolism
+Prkab2,IMPC_CBC_017_001,Triglycerides,metabolism
+Prkab2,IMPC_CBC_018_001,Glucose,metabolism
+Prkab2,IMPC_IPG_010_001,Fasted blood glucose concentration,metabolism
+Prkab2,HRWL_OWT_001_001,Spleen weight,weight
+Prkab2,IMPC_DXA_009_001,Fat/Body weight,weight
+Twf1,M-G-P_003_001_002,Body mass after experiment,
+Twf1,M-G-P_005_001_003,Lean mass,
+Twf1,M-G-P_005_001_006,Body length,
+Twf1,M-G-P_008_001_001,Body position,
+Twf1,M-G-P_008_001_002,Tremor,
+Twf1,M-G-P_008_001_003,Defecation,
+Twf1,M-G-P_008_001_004,Urination,
+Twf1,M-G-P_008_001_008,Locomotor activity,
+Twf1,M-G-P_008_001_009,Gait,
+Twf1,M-G-P_008_001_011,Pelvic elevation,
+Twf1,M-G-P_008_001_013,Startle response,
+Twf1,M-G-P_008_001_014,Touch Escape,
+Twf1,M-G-P_008_001_015,Positional passivity,
+Twf1,M-G-P_008_001_017,Limb grasping,
+Twf1,M-G-P_008_001_018,Pinna reflex,
+Twf1,M-G-P_008_001_019,Corneal Reflex,
+Twf1,M-G-P_008_001_020,Contact righting reflex,
+Twf1,M-G-P_008_001_022,Vocalization,
+Twf1,M-G-P_012_001_001,Time of first response,
+Twf1,M-G-P_013_001_003,Left retina,
+Twf1,M-G-P_013_001_004,Left Retina Pigmentation,
+Twf1,M-G-P_013_001_007,Right retina,
+Twf1,M-G-P_013_001_012,Left eye blood vessels structure,
+Twf1,M-G-P_013_001_013,Left eye blood vessels pattern,
+Twf1,M-G-P_013_001_014,Right eye blood vessels,
+Twf1,M-G-P_013_001_016,Right eye blood vessels pattern,
+Twf1,M-G-P_016_001_001,White blood cell-count,
+Twf1,M-G-P_016_001_002,Red Blood Cell-count,
+Twf1,M-G-P_016_001_008,Platelets-count,
+Twf1,M-G-P_020_001_004,Visual abnormality,
+Twf1,M-G-P_025_001_002,Urea,
+Twf1,M-G-P_025_001_003,Creatinine,
+Twf1,M-G-P_025_001_004,Sodium,
+Twf1,M-G-P_025_001_005,Potassium,
+Twf1,M-G-P_025_001_006,Chloride,
+Twf1,M-G-P_025_001_007,Total protein,
+Twf1,M-G-P_025_001_010,Phosphorus,
+Twf1,M-G-P_025_001_011,Iron,
+Twf1,M-G-P_025_001_013,Aspartate aminotransferase,
+Twf1,M-G-P_025_001_020,Creatine kinase,
+Twf1,M-G-P_025_001_022,Total bilirubin,
+Twf1,M-G-P_025_001_028,Fructosamine,
+Twf1,M-G-P_025_001_030,Magnesium,
+Twf1,M-G-P_026_001_003,Coat intact,
+Twf1,M-G-P_026_001_004,Coat colouration,
+Twf1,M-G-P_026_001_006,Skin condition,
+Twf1,M-G-P_026_001_009,Head morphology,
+Twf1,M-G-P_026_001_011,Snout morphology,
+Twf1,M-G-P_026_001_012,Incisor,
+Twf1,M-G-P_026_001_014,Whiskers,
+Twf1,M-G-P_026_001_018,Eye size,
+Twf1,M-G-P_026_001_025,Hind paw size,
+Twf1,M-G-P_026_001_026,Hindlimb foot pads,
+Twf1,M-G-P_026_001_027,Hindlimb nails,
+Twf1,M-G-P_026_001_030,Genitalia size,
+Twf1,M-G-P_026_001_031,Tail length,
+Twf1,MGP_025_001_015,Alkaline phosphatase,
+Twf1,M-G-P_005_001_005,Bone Mineral Content,bone
+Twf1,M-G-P_006_001_007,Shape of humerus,bone
+Twf1,M-G-P_006_001_008,Joints,bone
+Twf1,M-G-P_006_001_010,Maxilla,bone
+Twf1,M-G-P_006_001_012,Pelvis,bone
+Twf1,M-G-P_006_001_013,Radius,bone
+Twf1,M-G-P_006_001_019,Skull shape,bone
+Twf1,M-G-P_006_001_021,Teeth,bone
+Twf1,M-G-P_006_001_022,Tibia,bone
+Twf1,M-G-P_006_001_029,Processes on vertebrae,bone
+Twf1,M-G-P_006_001_030,Shape of vertebrae,bone
+Twf1,M-G-P_020_001_002,Heart weight,cardiovascular
+Twf1,M-G-P_006_001_007,Shape of humerus,images
+Twf1,M-G-P_006_001_008,Joints,images
+Twf1,M-G-P_006_001_010,Maxilla,images
+Twf1,M-G-P_006_001_012,Pelvis,images
+Twf1,M-G-P_006_001_013,Radius,images
+Twf1,M-G-P_006_001_019,Skull shape,images
+Twf1,M-G-P_006_001_021,Teeth,images
+Twf1,M-G-P_006_001_022,Tibia,images
+Twf1,M-G-P_006_001_029,Processes on vertebrae,images
+Twf1,M-G-P_006_001_030,Shape of vertebrae,images
+Twf1,M-G-P_014_001_006,Cornea,images
+Twf1,M-G-P_014_001_007,Cornea opacity,images
+Twf1,M-G-P_014_001_008,Cornea vascularisation,images
+Twf1,M-G-P_014_001_009,Lens,images
+Twf1,M-G-P_014_001_011,Iris/pupil,images
+Twf1,M-G-P_014_001_012,Iris/Pupil position,images
+Twf1,M-G-P_014_001_014,Iris/pupil light response,images
+Twf1,M-G-P_025_001_018,Triglyceride,metabolism
+Twf1,M-G-P_025_001_023,HDL-cholesterol,metabolism
+Twf1,M-G-P_025_001_024,LDL-cholesterol,metabolism
+Twf1,M-G-P_004_001_001,Body weight,weight
+Twf1,M-G-P_013_001_018,Body weight,weight
+Twf1,M-G-P_020_001_002,Heart weight,weight
