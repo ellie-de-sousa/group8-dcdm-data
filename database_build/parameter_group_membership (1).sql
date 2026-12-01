@@ -37,7 +37,7 @@ WHERE (
     SUBSTRING_INDEX(procedure_id, '_', -1)
         IN ('ECG', 'ECH', 'HWT')
     OR LOWER(parameter_name) REGEXP
-        'heart|\\b(cardiac|cardiovascular|aorta|aortic|atrium|atrial)\\b'
+        'heart|\\b(cardiac|cardiovascular|aorta|aortic|atrium|atrial|pericardium|pericardial)\\b'
 )
 AND (procedure_id IS NULL OR SUBSTRING_INDEX(procedure_id, '_', -1) <> 'EXD');
 
@@ -72,7 +72,9 @@ INSERT IGNORE INTO parameter_group_membership (parameterId, group_id)
 SELECT parameterId, 8
 FROM parameter
 WHERE SUBSTRING_INDEX(procedure_id, '_', -1)
-    IN ('OFD', 'YMZ', 'FEA', 'LDT', 'ACS');
+    IN ('OFD', 'YMZ', 'FEA', 'LDT', 'ACS')
+    OR LOWER(parameter_name) REGEXP '\\bgait\\b'
+);
 
 -- Additional parameters from other pipelines
 
@@ -145,7 +147,9 @@ AND (
         IN ('ESLIM_007', 'M-G-P_007', 'ESLIM_011')
     OR SUBSTRING_INDEX(SUBSTRING_INDEX(parameterId, '_', 2), '_', -1)
         IN ('OFD', 'YMZ', 'FEA', 'LDT', 'ACS')
+        OR LOWER(parameter_name) REGEXP '\\bgait\\b'
 );
+
 
 -- remove set up details
 DELETE m FROM parameter_group_membership m
