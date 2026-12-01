@@ -73,8 +73,7 @@ SELECT parameterId, 8
 FROM parameter
 WHERE SUBSTRING_INDEX(procedure_id, '_', -1)
     IN ('OFD', 'YMZ', 'FEA', 'LDT', 'ACS')
-    OR LOWER(parameter_name) REGEXP '\\bgait\\b'
-);
+    OR LOWER(parameter_name) REGEXP '\\bgait\\b';
 
 -- Additional parameters from other pipelines
 
