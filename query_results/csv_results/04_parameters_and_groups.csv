@@ -29,7 +29,6 @@ Gjc1,IMPC_CSD_078_001,Vocalization,
 Gjc1,IMPC_DXA_003_001,Lean mass,
 Gjc1,IMPC_DXA_006_001,Body length,
 Gjc1,IMPC_EVM_001_001,Outcome,
-Gjc1,IMPC_GEL_006_001,Pericardium Morphology,
 Gjc1,IMPC_GEL_019_001,Chorioallantoic fusion,
 Gjc1,IMPC_GEL_027_001,Neural tube closure,
 Gjc1,IMPC_GEL_032_001,Embryo Size,
@@ -69,6 +68,7 @@ Gjc1,IMPC_GEL_029_001,Midbrain,brain
 Gjc1,IMPC_GEL_030_001,Hindbrain,brain
 Gjc1,IMPC_GEM_068_001,Forebrain morphology,brain
 Gjc1,IMPC_ECG_007_001,QRS,cardiovascular
+Gjc1,IMPC_GEL_006_001,Pericardium Morphology,cardiovascular
 Gjc1,IMPC_HWT_008_001,Heart weight,cardiovascular
 Gjc1,IMPC_EYE_003_001,Eye Hemorrhage or Blood Presence,images
 Gjc1,IMPC_EYE_008_001,Corneal opacity,images
@@ -117,7 +117,6 @@ Grin3b,IMPC_CSD_023_001,Vibrissae - presence,
 Grin3b,IMPC_CSD_025_001,Head size,
 Grin3b,IMPC_CSD_027_001,Ears,
 Grin3b,IMPC_CSD_032_001,Locomotor activity,
-Grin3b,IMPC_CSD_033_001,Gait,
 Grin3b,IMPC_CSD_037_001,Unexpected behaviors,
 Grin3b,IMPC_CSD_038_001,Trunk curl,
 Grin3b,IMPC_CSD_039_001,Limb grasp,
@@ -143,6 +142,7 @@ Grin3b,IMPC_HEM_039_001,Large Unstained Cell (LUC) count,
 Grin3b,IMPC_ACS_006_001,Response amplitude - S,behaviour
 Grin3b,IMPC_ACS_034_001,% Pre-pulse inhibition - PPI2,behaviour
 Grin3b,IMPC_ACS_035_001,% Pre-pulse inhibition - PPI3,behaviour
+Grin3b,IMPC_CSD_033_001,Gait,behaviour
 Grin3b,IMPC_DXA_004_001,Bone Mineral Density (excluding skull),bone
 Grin3b,IMPC_DXA_005_001,Bone Mineral Content (excluding skull),bone
 Grin3b,IMPC_XRY_006_001,Scapulae,bone
@@ -316,7 +316,6 @@ Twf1,M-G-P_008_001_002,Tremor,
 Twf1,M-G-P_008_001_003,Defecation,
 Twf1,M-G-P_008_001_004,Urination,
 Twf1,M-G-P_008_001_008,Locomotor activity,
-Twf1,M-G-P_008_001_009,Gait,
 Twf1,M-G-P_008_001_011,Pelvic elevation,
 Twf1,M-G-P_008_001_013,Startle response,
 Twf1,M-G-P_008_001_014,Touch Escape,
@@ -365,6 +364,7 @@ Twf1,M-G-P_026_001_027,Hindlimb nails,
 Twf1,M-G-P_026_001_030,Genitalia size,
 Twf1,M-G-P_026_001_031,Tail length,
 Twf1,MGP_025_001_015,Alkaline phosphatase,
+Twf1,M-G-P_008_001_009,Gait,behaviour
 Twf1,M-G-P_005_001_005,Bone Mineral Content,bone
 Twf1,M-G-P_006_001_007,Shape of humerus,bone
 Twf1,M-G-P_006_001_008,Joints,bone

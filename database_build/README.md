@@ -86,7 +86,7 @@ Check the table row counts after importing the data. Some of the main validation
 | `procedures` | 51 |
 | `parameter` | 4,643 |
 | `parameter_groups` | 8 |
-| `parameter_group_membership` | 2,159 |
+| `parameter_group_membership` | 2,174 |
 | `analyses` | 27,313 |
 | `species` | 3 |
 
