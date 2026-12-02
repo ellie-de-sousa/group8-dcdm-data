@@ -1,0 +1,284 @@
+---
+title: "clean_procedure.rmd"
+format: html
+editor: visual
+---
+
+### Procedure script
+
+This script cleans IMPC_description.txt .
+
+- run clean_parameter_description.rmd first, as this script reads its output.
+
+```{r}
+#install.packages("dplyr")
+library(dplyr)
+
+# count values with a space at the start, and at the end
+leading_spaces  <- function(x) sum(grepl("^\\s", x))
+trailing_spaces <- function(x) sum(grepl("\\s$", x))
+
+#count values containing odd characters
+odd_chars <- function(x) sum(grepl("[^\\x01-\\x7F]", x, perl = TRUE))
+
+# count web formatting issues 
+web_chars <- function(x) sum(grepl("[&<>]", x))
+```
+
+##### import the files:
+
+```{r}
+IMPC_description <- read.csv("IMPC_procedure.txt", na.strings = "")
+
+# rename as the column names so they cannot be confused with parameter name and description once the files are joined
+names(IMPC_description)[names(IMPC_description) == "name"]        <- "procedure_name"
+names(IMPC_description)[names(IMPC_description) == "description"] <- "procedure_description"
+
+# load the cleaned parameter versions 
+parameter_versions <- read.csv("outputs/parameter_versions_clean.csv")
+```
+
+##### Inspect the data:
+
+```{r}
+dim(IMPC_description)
+head(IMPC_description)
+tail(IMPC_description)
+str(IMPC_description)
+
+# number of different values in each column
+sapply(IMPC_description, function(x) length(unique(x)))
+```
+
+```{r}
+# show duplicated rows 
+qc_duplicates <- sum(duplicated(IMPC_description))
+qc_duplicates
+```
+
+- The file uses a comma then space between columns, so every value after the first column starts with a spaces. Descriptions that are blank are stored as a space and therefore not read as NA when importing.
+
+##### remove all strings with a space or that are blank:
+
+```{r}
+# check every column with the shared fucntions
+sapply(IMPC_description, leading_spaces)
+sapply(IMPC_description, trailing_spaces)
+sapply(IMPC_description, odd_chars)
+
+# counts for the QC log
+qc_leading <- sum(sapply(IMPC_description, leading_spaces))
+qc_trailing <- sum(sapply(IMPC_description, trailing_spaces))
+qc_odd   <- sum(sapply(IMPC_description, odd_chars))
+
+IMPC_description[] <- lapply(IMPC_description, trimws)
+
+# check - all should be 0
+sapply(IMPC_description, leading_spaces)
+sapply(IMPC_description, trailing_spaces)
+```
+
+##### convert empty text to NA to ensure missing descriptions are stored as NULL in MySQL:
+
+```{r}
+colSums(IMPC_description == "", na.rm = TRUE)
+        
+qc_empty <- sum(IMPC_description$procedure_description == "", na.rm = TRUE)
+IMPC_description$procedure_description[IMPC_description$procedure_description == ""] <- NA
+
+#Check no empty text is left
+sum(IMPC_description$procedure_description == "", na.rm = TRUE) 
+sum(is.na(IMPC_description$procedure_description)) 
+```
+
+##### convert isMandatory to logical which MySQL stores as BOOLEAN:
+
+```{r}
+class(IMPC_description$isMandatory)
+table(IMPC_description$isMandatory, useNA = "ifany") # check the values which are true and false (characters)
+
+IMPC_description$isMandatory <- as.logical(IMPC_description$isMandatory) # convert to boolean
+
+class(IMPC_description$isMandatory)   # logical 
+qc_mand <- sum(is.na(IMPC_description$isMandatory))  # 0
+qc_mand
+sum(IMPC_description$isMandatory)  
+```
+
+##### link to the parameter file:
+
+- impcParameterOrigId shares a column with the parameter file. Every ID much be present in both files.
+
+```{r}
+missing_in_parameters <- setdiff(IMPC_description$impcParameterOrigId,
+                                 parameter_versions$impcParameterOrigId)
+missing_in_procedures <- setdiff(parameter_versions$impcParameterOrigId,
+                                 IMPC_description$impcParameterOrigId)
+missing_id <- length(missing_in_parameters)
+missing_id_two <- length(missing_in_procedures) # should both be 0
+missing_id <- missing_id + missing_id_two
+```
+
+##### Join the two files on this ID, so every row gets a parameter and procedure code:
+
+```{r}
+IMPC_merged <- merge(parameter_versions, IMPC_description, by = "impcParameterOrigId" )
+
+nrow(IMPC_merged) # should ne 5311 as no rows should be lost
+sum(is.na(IMPC_merged$procedure_id)) # should be 0: every row has a procedure code
+
+
+# the procedure code and name should have a one-to-one relationship - check if they can be a key
+nrow(unique(IMPC_merged[, c("procedure_name", "procedure_id")]))
+length(unique(IMPC_merged$procedure_id)) # should both be 51
+```
+
+- isMandatory describes a parameter, so every version of the same parameter must have the same value.
+
+```{r}
+mandatory <- unique(IMPC_merged[, c("parameterId", "isMandatory")])
+nrow(mandatory)  # should have no conflicts (value = 3600)
+```
+
+##### one description per procedure:
+
+```{r}
+procedures <- unique(IMPC_merged[, c("procedure_id", "procedure_name", "procedure_description")])
+nrow(procedures)  # 55 rows , but only 51 procedures as shown in the past code
+
+# show the rows for 4 procedures with more than one description
+procedures[duplicated(procedures$procedure_id) | duplicated(procedures$procedure_id, fromLast = TRUE), ]
+
+# compare the ECG descriptions length
+nchar(procedures$procedure_description[procedures$procedure_name == "Electrocardiogram (ECG)"])
+```
+
+[Two issues were identified:]{.underline}
+
+1.  ECG has two descriptions. one is a shorter version of the other. 2. three procedures have descriptions on some of their rows, but are blank on the rest.
+
+Decision: keep the longest description for each procedure. therefore, no information is lost and the rule is consistent across all procedures.
+
+```{r}
+qc_multi <- sum(duplicated(procedures$procedure_id)) # for the QC log
+
+# sort so the longest descriptions get put first for each procedure. then keep the first row of each procedure
+
+procedures <- procedures[order(is.na(procedures$procedure_description), -nchar(procedures$procedure_description)), ]
+procedures <- procedures[!duplicated(procedures$procedure_id), ]
+
+nrow(procedures)   
+sum(duplicated(procedures$procedure_id))   
+sum(is.na(procedures$procedure_description))  # 29 procedures have no description - keep as NA
+
+```
+
+##### look through the descriptions:
+
+```{r}
+procedures$procedure_description[!is.na(procedures$procedure_description)]
+
+# three descriptions contain webcodes instad of normal characters
+web_chars(procedures$procedure_description)
+
+# check how many are HTML codes 
+n_html <- sum(grepl("&[a-z]+;", procedures$procedure_description))
+n_html
+procedures$procedure_description[grepl("&[a-z]+;", procedures$procedure_description)] # print the descriptions which contain these codes
+
+procedures$procedure_description <- gsub("&nbsp;", " ", procedures$procedure_description, fixed = TRUE)
+procedures$procedure_description <- gsub("&amp;", "&", procedures$procedure_description, fixed = TRUE)
+
+# trim again since changing nbsp to a space can leave a double space
+procedures$procedure_description <- trimws(gsub(" {2,}", " ", procedures$procedure_description))
+
+sum(grepl("&[a-z]+;", procedures$procedure_description)) # expected = 0
+
+```
+
+##### build the table for SQL:
+
+- Each procedure has one description in the file, so SQL can make 51 procedures from this table.
+
+```{r}
+# join every parameter version to its procedure 
+parameter_sql <- merge(IMPC_merged[, c("impcParameterOrigId", "parameterId", "parameter_name", "parameter_description", "isMandatory" , "procedure_id" )], procedures, by = "procedure_id")
+
+# merge moved the procedure_id to the front so the columns need to be put back in the order SQL expects
+
+parameter_sql <- parameter_sql %>%
+  select(impcParameterOrigId, parameterId, parameter_name, parameter_description, isMandatory, procedure_id, procedure_name, procedure_description)
+
+# check that the table can be split without error in SQL
+parameter_sql %>%
+  count(parameterId, parameter_name, parameter_description, isMandatory, procedure_id) %>%
+  nrow()   # 3600
+
+parameter_sql %>%
+  count(procedure_id, procedure_name, procedure_description) %>%
+  nrow()   # 51
+```
+
+### QC table
+
+if there is a failed result, a problem was found. the action records how the issue was addressed.
+
+```{r}
+qc_check <- c("duplicated rows",
+              "values with leading spaces",
+              "values with trailing spaces",
+              "values with odd charcters",
+              "blank descriptions",
+              "isMandatory values not TRUE or FALSE",
+              "OrigIds missing",
+              "procedures with more than one description",
+              "web codes in description")
+
+qc_count <- c(qc_duplicates, qc_leading, qc_trailing, qc_odd, qc_empty, qc_mand, missing_id, qc_multi, n_html)
+
+qc_action <- c("checked",
+               "trimmed",
+               "trimmed",
+               "checked",
+               "converted to NA",
+               "checked",
+               "checked",
+               "kept the longest description",
+               "replace wecodes")
+
+qc_result <- c()
+for(i in 1:length(qc_check)){
+  if(qc_count[i] == 0){
+    print(paste0(qc_check[i], "passed QC"))
+    qc_result[i] <- "passed"
+  }else{
+    print(paste0(qc_check[i], "failed QC", qc_count[i], "found"))
+    qc_result[i] <- "failed"
+  }
+}
+
+qc_procedure <- data.frame(check =qc_check, count = qc_count, result = qc_result, action = qc_action)
+qc_procedure
+
+table(qc_procedure$result)
+```
+
+```{r}
+write.csv(parameter_sql, "outputs/clean_procedure_sql_up.csv", row.names = FALSE)
+dir.create("outputs/reports", showWarnings = FALSE)
+write.csv(qc_procedure, "outputs/reports/qc_procedure.csv", row.names = FALSE)
+```
+
+**save a column of the clean procedures for the RShiny app:**
+
+```{r}
+# make a copy of the procedures table
+procedures_shiny <- procedures
+
+#rename to the names which the app expect 
+names(procedures_shiny) <- c("procedure_id", "name", "description")
+
+#save in the output directory 
+
+write.csv(procedures_shiny, "outputs/procedures.csv", row.names = FALSE)
+```
