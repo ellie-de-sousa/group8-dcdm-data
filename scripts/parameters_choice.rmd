@@ -1,0 +1,204 @@
+---
+title: "paramaeters_choice"
+format: html
+editor: visual
+---
+
+This script is how the 8 parameters were chosen: weight, image, brain, immune, cardiovascular, bone, metabolism and behaviour. It looks at the parameters in the already cleaned data (parameter_description_clean and cleaned_data.csv). the groups are made in the SQL.
+
+##### A parameter gets into a group in two differing ways:
+
+1.  by the code being a whole test: the procedure is a test of the selected body system, so every parameter in it goes in.
+2.  keywords: the parameter names all have groups keywords in them, so that just that specified parameter goes in. this is only used when some of the test belongs to the group.
+
+##### load packages
+
+```{r}
+#install.packages("dplyr")
+library(dplyr)
+```
+
+##### load the cleaned parameters and main data:
+
+```{r}
+
+parameter_sql <- read.csv("outputs/clean_procedure_sql.csv")
+
+# the cleaned procedures file 
+procedures <- read.csv("outputs/procedures.csv")
+
+# the cleaned main data 
+main_data <- read.csv("outputs/cleaned_data.csv")
+```
+
+the cleaned parameter file has one row per version - only keep the needed columns where there is one row per parameter
+
+```{r}
+#keep needed columns and remove repeated rows 
+paramaters <- parameter_sql %>%
+  select(parameterId, parameter_name, procedure_id, procedure_name) %>%
+  distinct()
+
+nrow(paramaters) # 3600
+head(paramaters)
+
+group_names <- c("weight", "images", "brain", "immune", "cardiovascular", "bone", "metabolism", "behaviour")
+```
+
+**Find the keywords:**
+
+- split the parameter names into single words. this ensures the keywords are actually present in the data.
+
+```{r}
+#use the function tolower to make all characters lower case so they're counted as the same word; strsplit cuts the names into keywords; unlist to put all count_word into a list 
+total_words <- unlist(strsplit(tolower(paramaters$parameter_name), "[^a-z]+"))
+```
+
+**make table which counting how many times each word appears:**
+
+```{r}
+keywords <- as.data.frame(table(total_words))
+keywords <- keywords[order(keywords$Freq, decreasing = TRUE), ]
+
+write.csv(keywords, "outputs/parameter_word_counts.csv", row.names = FALSE)
+```
+
+- the table is saved so it can be read through.
+
+- each keyword was checked before it is used as a keyword, by looking at every name it matches.
+
+##### find the whole tests:
+
+- List all 51 procedure names. if a test's name says it tests that body system, every parameter in it can go into the group.
+
+```{r}
+#one row per procedure with the name
+procedures <- procedures[order(procedures$name), ]
+```
+
+```{r}
+#look through all 51 test names 
+procedures[, c("procedure_id", "name")]
+write.csv(procedures, "outputs/groups/all_tests.csv", row.names = FALSE)
+```
+
+##### Search the test names for each group:
+
+```{r}
+#put the keycount_word into the same order as the group names
+
+test_count_word <- c("weight",
+                "x-ray|microct|\\bopt\\b|eye morphology",
+                "brain",
+                "immunophenotyping",
+                "electrocardiogram|echo|heart",
+                "x-ray",
+                "glucose|insulin|calorimetry",
+                "open field|maze|fear|light-dark|startle")
+
+# go through the groups individually 
+
+for (i in 1:length(group_names)){
+  #keep the test which contain the keycount_word
+  tests <- procedures[grepl(test_count_word[i],
+                            procedures$name, ignore.case = TRUE), ]
+  
+  #print how many were found and which ones 
+  print(paste0(group_names[i], nrow(tests), "tests found"))
+  print(tests)
+  write.csv(tests, paste0("outputs/", group_names[i], "_whole_tests.csv"), row.names = FALSE)
+
+}
+```
+
+##### Check the keywords:
+
+- list the matched parameter names to show whether a word picks up the wrong parameters, and which tests belong to a whole group.
+
+```{r}
+group_keyword <- c("weight",
+                 "image",
+                 "brain|cerebellum|cerebral|hippocampus|thalamus",
+                 "leukocyte|lymphocyte|monocyte|neutrophil|eosinophil|macrophage",
+                 "heart|cardiac|cardiovascular|aorta|aortic|atrium|atrial",
+                 "bone|femur|tibia|vertebra|skull|\\brib\\b|mineral",
+                 "glucose|insulin|cholesterol|triglyceride",
+                 "conditioning|freezing|startle|arena|maze|locomotor|rearing")
+
+for (i in 1:length(group_names)){
+  #count how many parameters match the word in each test
+  check <- paramaters %>%
+    mutate(match = grepl(group_keyword[i], parameter_name, ignore.case = TRUE)) %>%
+    group_by(procedure_id, procedure_name) %>%
+    summarise(matches = sum(match), total = n()) %>%
+    filter(matches > 0) 
+    #only keep the tests with a match 
+    
+    #sort the names which matches to check if they fit to the groups
+    matched <- paramaters %>%
+      filter(grepl(group_keyword[i], parameter_name, ignore.case = TRUE)) %>%
+      arrange(procedure_id)
+              
+              print(group_names[i])
+              print(matched)
+              print(check)
+              write.csv(check, paste0("outputs/", group_names[i], "_procedures.csv"), row.names = FALSE)
+              write.csv(matched, paste0("outputs/", group_names[i], "_names.csv"), row.names = FALSE)
+}
+```
+
+##### check the parameters from other centers:
+
+the main data has 1,043 parameters that aren't in the parameter file, from other test centers. SQL works out a test from the last part of its procedure code. some centers number their tests instead.
+
+```{r}
+#one row per paramater in the main data. rows with no ID are skipped
+main_parameters <- main_data %>%
+  filter(!is.na(parameter_stable_id)) %>%
+  select(parameter_stable_id, parameter_name) %>%
+  distinct()
+```
+
+```{r}
+#procedure and test code made the same say in the parameter script (split them up)
+main_parameters$procedure_id <- gsub("_[0-9]{3}_[0-9]{3}$", "", main_parameters$parameter_stable_id)
+main_parameters$test <- sub(".*_", "", main_parameters$procedure_id)
+```
+
+```{r}
+#keep tests where their code isn't an IMPC test code as SQL cannot recognise these 
+add <- main_parameters[!(main_parameters$test %in% sub("IMPC_", "", paramaters$procedure_id)), ]
+add <- add[order(add$procedure_id), ]
+
+unique(add$procedure_id)
+
+write.csv(add, "outputs/other_centres_names.csv", row.names = FALSE)
+```
+
+- save as a csv file so the names of each test can be read (other_centers_test.csv)
+
+- saved so the names in each test can be read together.
+
+- if most of the test's names are the same as the IMPC test names, it is the same test conducted at another centre.
+
+```{r}
+# parameters from the IMPC whole tests
+whole_names <- tolower(main_parameters$parameter_name[main_parameters$test %in%
+                                                    c("XRY", "EMA", "EML","EMO", "EOL", "MAA", "EYE", "IMM", "ECG", "ECH", "HWT","IPG", "INS", "CAL", "OFD", "YMZ", "FEA", "LDT", "ACS")])
+```
+
+```{r}
+#count how many names are the same as the whole tests name
+same <- add %>%
+  mutate(same_name = tolower(parameter_name) %in% whole_names) %>%
+  #prints true if the name is also in a whole test
+  group_by(procedure_id) %>%
+  summarise(total = n(), same_names = sum(same_name)) %>%
+  filter(same_names > 0) 
+
+same
+
+write.csv(same, "outputs/other_centres_matches.csv", row.names = FALSE)
+```
+
+choosing which centers are added: a test was added if more than 50% of its parameters names match an IMPC test. tests worded differently from IMPC were identified through reading their names in other_centres_names.csv.
