@@ -1,0 +1,13 @@
+"procedure_id","procedure_name","matches","total"
+"IMPC_ALZ","Adult LacZ",3,105
+"IMPC_BLK","Tissue Embedding and Block Banking",5,54
+"IMPC_DXA","Body Composition (DEXA lean/fat)",3,18
+"IMPC_ELZ","Embryo LacZ",3,92
+"IMPC_EMA","MicroCT E18.5",7,150
+"IMPC_EMO","MicroCT E14.5-E15.5",11,180
+"IMPC_EYE","Eye Morphology",1,93
+"IMPC_GEP","Gross Morphology Embryo E18.5",1,104
+"IMPC_HIS","Histopathology",47,543
+"IMPC_HWT","Heart Weight",2,12
+"IMPC_PAT","Gross Pathology and Tissue Collection",4,103
+"IMPC_XRY","X-ray",23,74

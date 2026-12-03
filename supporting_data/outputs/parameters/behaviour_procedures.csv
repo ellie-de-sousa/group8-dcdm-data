@@ -1,0 +1,9 @@
+"procedure_id","procedure_name","matches","total"
+"IMPC_ACS","Acoustic Startle and Pre-pulse Inhibition (PPI)",2,40
+"IMPC_CSD","Combined SHIRPA and Dysmorphology",3,101
+"IMPC_EXD","Experimental design",4,141
+"IMPC_FEA","Fear Conditioning",65,108
+"IMPC_FOR","Formalin Test",2,26
+"IMPC_LDT","Light-Dark Test",5,34
+"IMPC_OFD","Open Field",11,52
+"IMPC_YMZ","Y-maze",3,28

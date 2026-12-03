@@ -1,0 +1,6 @@
+"procedure_id","name","description"
+"IMPC_ACS","Acoustic Startle and Pre-pulse Inhibition (PPI)",NA
+"IMPC_FEA","Fear Conditioning","Fear Conditioning test assesses aversive learning and memory"
+"IMPC_LDT","Light-Dark Test","Light-Dark test monitors the anxiety-related behaviour of mice"
+"IMPC_OFD","Open Field","The Open Field test is used to assess anxiety and exploratory behaviors. It is based on the natural tendency of an animal to explore and to protect itself using avoidance which translates to a normal animal spending more time in the periphery of the Open Field arena than in the center (the most anxiogenic area)."
+"IMPC_YMZ","Y-maze","Y-maze assesses learning and memory; it can be used instead/in parallel of Fear Conditioning"

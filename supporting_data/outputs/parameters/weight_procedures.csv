@@ -1,0 +1,14 @@
+"procedure_id","procedure_name","matches","total"
+"IMPC_ABR","Auditory Brain Stem Response",1,54
+"IMPC_BWT","Body Weight",2,8
+"IMPC_CAL","Indirect Calorimetry",2,46
+"IMPC_CHL","Challenge Whole Body Plethysmography",1,49
+"IMPC_DXA","Body Composition (DEXA lean/fat)",4,18
+"IMPC_EXD","Experimental design",8,141
+"IMPC_GEP","Gross Morphology Embryo E18.5",1,104
+"IMPC_GRS","Grip Strength",3,14
+"IMPC_HWT","Heart Weight",4,12
+"IMPC_IMM","Immunophenotyping",2,407
+"IMPC_IPG","Intraperitoneal glucose tolerance test (IPGTT)",1,13
+"IMPC_OWT","Organ Weight",22,29
+"IMPC_PAT","Gross Pathology and Tissue Collection",2,103

@@ -1,0 +1,5 @@
+"procedure_id","procedure_name","matches","total"
+"IMPC_CBC","Clinical Chemistry",6,60
+"IMPC_EXD","Experimental design",4,141
+"IMPC_INS","Insulin Blood Level",1,23
+"IMPC_IPG","Intraperitoneal glucose tolerance test (IPGTT)",4,13

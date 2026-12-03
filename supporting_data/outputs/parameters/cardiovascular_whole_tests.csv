@@ -1,0 +1,4 @@
+"procedure_id","name","description"
+"IMPC_ECH","Echo","To assess the functionality of the heart in order to determine the presence of a mutant phenotype."
+"IMPC_ECG","Electrocardiogram (ECG)","To provide a high throughput method to obtain Electrocardiograms in a conscious mouse or an anesthetized mouse."
+"IMPC_HWT","Heart Weight","To evaluate cardiac size using heart weight and body weight."

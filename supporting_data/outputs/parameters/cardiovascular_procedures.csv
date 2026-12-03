@@ -1,0 +1,17 @@
+"procedure_id","procedure_name","matches","total"
+"IMPC_ALZ","Adult LacZ",2,105
+"IMPC_BLK","Tissue Embedding and Block Banking",1,54
+"IMPC_ECH","Echo",3,25
+"IMPC_ELZ","Embryo LacZ",3,92
+"IMPC_EMA","MicroCT E18.5",5,150
+"IMPC_EML","MicroCT E9.5",5,58
+"IMPC_EMO","MicroCT E14.5-E15.5",6,180
+"IMPC_EOL","OPT E9.5",5,53
+"IMPC_EXD","Experimental design",4,141
+"IMPC_GEL","Gross Morphology Embryo E9.5",9,72
+"IMPC_GEM","Gross Morphology Embryo E12.5",7,87
+"IMPC_GEO","Gross Morphology Embryo E14.5-E15.5",6,86
+"IMPC_GEP","Gross Morphology Embryo E18.5",4,104
+"IMPC_HIS","Histopathology",12,543
+"IMPC_HWT","Heart Weight",3,12
+"IMPC_PAT","Gross Pathology and Tissue Collection",2,103

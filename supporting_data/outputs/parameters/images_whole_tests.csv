@@ -1,0 +1,8 @@
+"procedure_id","name","description"
+"IMPC_EYE","Eye Morphology","To detect abnormalities in eye morphology."
+"IMPC_EMO","MicroCT E14.5-E15.5",NA
+"IMPC_MAA","MicroCT E14.5-E15.5 Analysis",NA
+"IMPC_EMA","MicroCT E18.5",NA
+"IMPC_EML","MicroCT E9.5",NA
+"IMPC_EOL","OPT E9.5",NA
+"IMPC_XRY","X-ray","Construct and analyse digital X-ray images in immobilised mice using a Faxitron X-Ray system or NTB digital X-ray scanner."

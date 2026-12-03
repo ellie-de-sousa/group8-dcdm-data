@@ -1,0 +1,4 @@
+"procedure_id","name","description"
+"IMPC_CAL","Indirect Calorimetry",NA
+"IMPC_INS","Insulin Blood Level","The insulin concentration in the blood is an important indicator of diabetes.Ontological description: abnormal circulating insulin level [MP:0001560]; increased circulating insulin level [MP:0002079]; decreased circulating insulin level [MP:0002727]."
+"IMPC_IPG","Intraperitoneal glucose tolerance test (IPGTT)",NA

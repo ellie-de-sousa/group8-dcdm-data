@@ -1,0 +1,4 @@
+"procedure_id","name","description"
+"IMPC_BWT","Body Weight",NA
+"IMPC_HWT","Heart Weight","To evaluate cardiac size using heart weight and body weight."
+"IMPC_OWT","Organ Weight","Organ weights from different tissues collected for IMPC"

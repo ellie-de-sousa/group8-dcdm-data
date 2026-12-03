@@ -1,0 +1,23 @@
+"procedure_id","procedure_name","matches","total"
+"IMPC_ALZ","Adult LacZ",3,105
+"IMPC_CSD","Combined SHIRPA and Dysmorphology",1,101
+"IMPC_ECG","Electrocardiogram (ECG)",2,32
+"IMPC_ECH","Echo",1,25
+"IMPC_ELZ","Embryo LacZ",4,92
+"IMPC_EMA","MicroCT E18.5",1,150
+"IMPC_EML","MicroCT E9.5",1,58
+"IMPC_EMO","MicroCT E14.5-E15.5",1,180
+"IMPC_EOL","OPT E9.5",1,53
+"IMPC_EYE","Eye Morphology",2,93
+"IMPC_GEL","Gross Morphology Embryo E9.5",2,72
+"IMPC_GEM","Gross Morphology Embryo E12.5",2,87
+"IMPC_GEO","Gross Morphology Embryo E14.5-E15.5",2,86
+"IMPC_GEP","Gross Morphology Embryo E18.5",2,104
+"IMPC_GPL","Gross Morphology Placenta E9.5",2,17
+"IMPC_GPM","Gross Morphology Placenta E12.5",2,18
+"IMPC_GPO","Gross Morphology Placenta E14.5-E15.5",2,18
+"IMPC_GPP","Gross Morphology Placenta E18.5",2,18
+"IMPC_HIS","Histopathology",1,543
+"IMPC_PAT","Gross Pathology and Tissue Collection",2,103
+"IMPC_WEL","Welfare Observations",1,5
+"IMPC_XRY","X-ray",7,74
