@@ -9,7 +9,7 @@ Hello, this is the short explanation of what you need to know about this interac
 ## How to run
 
 ``` r
-install.packages(c("shiny", "ggplot2", "plotly", "pheatmap))   # once
+install.packages(c("shiny", "ggplot2", "plotly", "pheatmap"))   # once
 shiny::runApp("shiny_app")                                     # from the repo folder
 ```
 
