@@ -196,6 +196,8 @@ qc_disease
 #Table of the passes a failures 
 table(qc_disease$result)
 
+# save qc table 
+write.csv(qc_disease, "outputs/reports/qc_disease.csv", row.names = FALSE)
 ```
 
 ##### save the files for SQL and the QC table:

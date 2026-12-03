@@ -264,7 +264,7 @@ table(qc_procedure$result)
 ```
 
 ```{r}
-write.csv(parameter_sql, "outputs/clean_procedure_sql_up.csv", row.names = FALSE)
+write.csv(parameter_sql, "outputs/clean_procedure_sql.csv", row.names = FALSE)
 dir.create("outputs/reports", showWarnings = FALSE)
 write.csv(qc_procedure, "outputs/reports/qc_procedure.csv", row.names = FALSE)
 ```

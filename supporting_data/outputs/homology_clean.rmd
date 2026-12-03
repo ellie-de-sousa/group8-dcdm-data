@@ -4,13 +4,13 @@ format: html
 editor: visual
 ---
 
-This script cleans bespokeTask_hml.txt 
+This script cleans bespokeTask_hml.txt
 
 Rule from bespokeInstructions_homology.txt:
 
 - keep an entry if it has a mouse Ensembl ID and at least one homology match.
 
-* install and load the packages needed 
+- install and load the packages needed
 
 ```{r}
 #install.packages("stringr")
@@ -38,7 +38,7 @@ colnames(hml_data) <- c("mouse_id", "human_id", "human_name", "human_last_common
 colnames(hml_data)
 ```
 
-Missing values 
+Missing values
 
 Count the missing values in each column:
 
@@ -46,7 +46,6 @@ Count the missing values in each column:
 missing_counts <- colSums(is.na(hml_data))
 print(missing_counts)
 ```
-
 
 Frequency tables for homology type and last common ancestor, including NA, to spot erroneous categories.
 
@@ -57,7 +56,6 @@ table(hml_data$gibbon_type, useNA = "ifany")
 table(hml_data$human_last_common_ancestor, useNA = "ifany")
 table(hml_data$gibbon_last_common_ancestor, useNA = "ifany")
 ```
-
 
 Check the percentage column. Both columns need to be between 0 and 100%.
 
@@ -77,13 +75,12 @@ print(human_out) # add to the QC
 print(gibbon_out)
 ```
 
-Gibbon matches with 0% are kept, since the match does exist. they are still noted in the QC. 
+Gibbon matches with 0% are kept, since the match does exist. they are still noted in the QC.
 
 ```{r}
 qc_gibbon_0 <- sum(hml_data$gibbon_percentage_identity == 0, na.rm = TRUE)
 qc_gibbon_0
 ```
-
 
 Each Ensembl ID has a predetermined length and their own prefix.
 
@@ -118,8 +115,6 @@ QC_gibbon_id
 QC_human_id
 ```
 
-
-
 Keep a row only if it has a mouse ID and at least one match. Count the rows which break this rule prior to removing them (as in the bespoke instructions file).
 
 ```{r}
@@ -136,7 +131,6 @@ qc_no_match
 hml_data <- hml_data[!id_no_match & !is.na(hml_data$mouse_id), ]
 nrow(hml_data) 
 ```
-
 
 Check where rows where gene is present and its name is missing.
 
@@ -163,7 +157,7 @@ shared_names <- unique(pairs_df$gene_name[duplicated(pairs_df$gene_name)])
 QC_shared <- length(shared_names) # save for the QC table
 ```
 
-#Reshape the table 
+#Reshape the table
 
 In the raw file, the homology matches sit side by side. Every human match is linked with every gibbon match, producing duplicated rows. So, the species need to be taken sepearatley, given the same column names and a species column, then stacked, so new species (rows) can later be added.
 
@@ -215,6 +209,7 @@ homology_sql <- all_matches %>%
 ```
 
 check that the homology IDs will load and work correctly once loaded onto the SQL
+
 ```{r}
 # make sure every mouse ID only have one name
 qc_mouse_dup <- sum(duplicated(mouse_genes$mouse_ensembl_id))
@@ -235,10 +230,7 @@ qc_missing_mouse <- sum(!unique(hml_data$mouse_id) %in%
 qc_missing_mouse
 ```
 
-
-
-
-## QC table 
+## QC table
 
 ```{r}
 qc_check <- c("human percentages outside 0-100",
@@ -283,3 +275,9 @@ table(qc_homology$result) # count the number of passes and fails
 
 ```
 
+##### Save the tables for SQL and the QC table:
+
+```{r}
+write.csv(homology_sql, "outputs/homology_sql.csv", row.names = FALSE)
+write.csv(qc_homology, "outputs/qc_reports/qc_homology.csv", row.names = FALSE)
+```

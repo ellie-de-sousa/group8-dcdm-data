@@ -259,6 +259,8 @@ qc_parameter
 # make a table of the numer of passes and faliures 
 table(qc_parameter$result)
 
+#save qc table
+write.csv(qc_parameter, "outputs/reports/qc_parameter_description.csv", row.names = FALSE)
 ```
 
 All OrigIds are kept because the procedure file needs them to join on, but each one gets name and description of the version kept for its parameter. This keeps the version, and allows SQL commands to give one row per parameter.
@@ -285,4 +287,10 @@ nrow(unique(parameter_versions[, -1])) # 3600: one per parameter
 length(unique(parameter_versions$procedure_id))
 sum(parameter_versions$procedure_id != sub("^([^_]+_[^_]+)_.*$", "\\1", parameter_versions$parameterId)) # 0
 
+```
+
+##### save for clean_procedure.rmd:
+
+```{r}
+write.csv(parameter_versions, "outputs/parameter_versions_clean.csv", row.names = FALSE)
 ```
