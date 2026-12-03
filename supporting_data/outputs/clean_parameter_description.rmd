@@ -54,7 +54,7 @@ spaces_before
 spaces_after
 
 #count the spaces for the QC table
-qc_leadind <- sum(spaces_before)
+qc_leading <- sum(spaces_before)
 qc_trailing <- sum(spaces_after)
 ```
 
